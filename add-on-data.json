@@ -6993,7 +6993,7 @@
         "litellm_provider": "dashscope",
         "mode": "chat",
         "source": "https://platform.qianwenai.com/pricing/api ; https://www.qianwenai.com/models",
-        "notes": "Tiered pricing by input length (CNY per 1M tokens):\n  all: input CNY 13, cache-hit CNY 1.3, output CNY 68 per 1M tokens\nThis entry uses the lowest tier (all); converted at 1 USD = 6.0 CNY.\nFeatures: cache, function-calling, model-experience, structured-outputs, web-search",
+        "notes": "Tiered pricing by input length (CNY per 1M tokens):\n  all: input CNY 13, cache-hit CNY 1.3, output CNY 68 per 1M tokens\nThis entry uses the lowest tier (all); converted at 1 USD = 6.0 CNY.\nExplicit prompt caching: creation CNY 13/1M, read within 5 min CNY 1.3/1M.\nFeatures: cache, function-calling, model-experience, structured-outputs, web-search",
         "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
         "max_tokens": 1048576,
