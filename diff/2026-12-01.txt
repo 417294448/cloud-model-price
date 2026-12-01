@@ -1,0 +1,221 @@
+===== 2026-12-01 21:31:27 更新 =====
+新增 19 / 减少 0 / 变更 133
+
+--- 新增模型（19）---
++ aiand/deepseek-ai/deepseek-v4-pro-0813  [aiand/chat] 入$1 出$2.5
++ aiand/moonshotai/kimi-k3.1-pro  [aiand/chat] 入$2 出$10
++ azure_ai/MAI-Code-2-Flash  [azure_ai/chat] 入$0.05 出$0.25
++ azure_ai/MAI-Image-2.7  [azure_ai/image_generation] 入$5 出-
++ azure_ai/MAI-Image-2.7-Flash  [azure_ai/image_generation] 入$1.75 出-
++ azure_ai/apac/Microsoft-Decision-1.1  [azure_ai/decisions] 入$0.05 出$0
++ azure_ai/eu/Microsoft-Decision-1.1  [azure_ai/decisions] 入$0.05 出$0
++ azure_ai/gpt-6.2-astra  [azure_ai/chat] 入$8 出$40
++ azure_ai/gpt-6.2-sol  [azure_ai/chat] 入$2 出$10
++ azure_ai/gpt-image-2.5-flare  [azure_ai/image_generation] 入$5 出-
++ azure_ai/gpt-image-2.5-sunburst  [azure_ai/image_generation] 入$5 出-
++ azure_ai/us/Microsoft-Decision-1.1  [azure_ai/decisions] 入$0.046 出$0
++ fal_ai/bytedance/seed-audio-1.5/video-translation  [fal_ai/video_generation] 入- 出-
++ groq/meta-models/muse-spark-open  [groq/chat] 入- 出-
++ groq/minimaxai/minimax-m2.7  [groq/chat] 入- 出-
++ nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast  [nebius/chat] 入$0.6 出$2.4
++ openai/Qwen/Qwen3-ASR-1.7B  [openai/audio_transcription] 入- 出-
++ perplexity/google/gemini-4-neon  [perplexity/responses] 入$3 出$15
++ replicate/prunaai/p-video-2-pro-lipsync  [replicate/video_generation] 入- 出-
+
+--- 发生变更（133）---
+~ azure_ai/Llama-3.3-70B-Instruct  [azure_ai/chat] 入$0.71 出$0.71
+~ azure_ai/Llama-4-Maverick-17B-128E-Instruct-FP8  [azure_ai/chat] 入$0.25 出$1
+~ azure_ai/Llama-4-Scout-17B-16E-Instruct  [azure_ai/chat] 入$0.2 出$0.78
+~ azure_ai/mistral-large-4-latest  [azure_ai/chat] 入$0.7 出$2.1
+~ baseten/decision-models/baseten-bison-latest  [baseten/decisions] 入$0.1 出$0
+~ bedrock/claude_platform/claude-sonnet-4-5  [bedrock/chat] 入$3 出$15
+~ bedrock_mantle/us-gov-east-1/openai.gpt-5.4  [bedrock_mantle/responses] 入$3.375 出$20.25
+~ bedrock_mantle/us-gov-east-1/openai.gpt-5.6-luna  [bedrock_mantle/responses] 入$0.27 出$1.62
+~ bedrock_mantle/us-gov-east-1/openai.gpt-5.6-terra  [bedrock_mantle/responses] 入$2.7 出$16.2
+~ bedrock_mantle/us-gov-west-1/openai.gpt-5.4  [bedrock_mantle/responses] 入$3.375 出$20.25
+~ bedrock_mantle/us-gov-west-1/openai.gpt-5.6-luna  [bedrock_mantle/responses] 入$0.27 出$1.62
+~ bedrock_mantle/us-gov-west-1/openai.gpt-5.6-terra  [bedrock_mantle/responses] 入$2.7 出$16.2
+~ chatgpt/gpt-5.3-codex-spark  [chatgpt/responses] 入- 出-
+~ claude-opus-4-8  [anthropic/chat] 入$5 出$25
+~ cloudflare/@cf/cloudflare/clef-flash  [cloudflare/evaluation] 入$0.038 出$0
+~ cloudflare/clef-flash  [cloudflare/evaluation] 入$0.038 出$0
+~ databricks/databricks-gemini-nano-banana-2-1  [databricks/chat] 入$1.875 出$9.375
+~ daybreak-blue-latest  [openai/chat] 入$5 出$30
+~ eu.anthropic.claude-haiku-4-5-20251001-v1:0  [bedrock_converse/chat] 入$1.1 出$5.5
+~ fallback_generalizations  [/] 入- 出-
+~ fireworks_ai/accounts/fireworks/models/inkling-2-mini  [fireworks_ai/chat] 入$0.15 出$0.5
+~ fireworks_ai/accounts/fireworks/models/rune  [fireworks_ai/decisions] 入$0.042 出$0
+~ gemini-2.5-flash  [vertex_ai-language-models/chat] 入$0.3 出$2.5
+~ gemini-2.5-flash-lite  [vertex_ai-language-models/chat] 入$0.1 出$0.4
+~ gemini-2.5-flash-lite-preview-09-2025  [vertex_ai-language-models/chat] 入$0.1 出$0.4
+~ gemini-2.5-flash-preview-09-2025  [vertex_ai-language-models/chat] 入$0.3 出$2.5
+~ gemini-2.5-pro  [vertex_ai-language-models/chat] 入$1.25 出$10
+~ gemini-3-flash-preview  [vertex_ai-language-models/chat] 入$0.5 出$3
+~ gemini-3.1-flash-lite  [vertex_ai-language-models/chat] 入$0.25 出$1.5
+~ gemini-3.1-pro-preview  [vertex_ai-language-models/chat] 入$2 出$12 图$0.00012
+~ gemini-3.1-pro-preview-customtools  [vertex_ai-language-models/chat] 入$2 出$12 图$0.00012
+~ gemini-3.5-flash  [vertex_ai-language-models/chat] 入$1.5 出$9
+~ gemini-3.5-flash-lite  [vertex_ai-language-models/chat] 入$0.3 出$2.5
+~ gemini-3.6-flash  [vertex_ai-language-models/chat] 入$0.75 出$3.75
+~ gemini-embedding-001  [vertex_ai-embedding-models/embedding] 入$0.15 出$0
+~ gemini-robotics-er-2-preview  [vertex_ai-language-models/chat] 入$1 出$5
+~ gemini/gemini-2.5-flash  [gemini/chat] 入$0.3 出$2.5
+~ gemini/gemini-2.5-flash-lite  [gemini/chat] 入$0.1 出$0.4
+~ gemini/gemini-2.5-pro  [gemini/chat] 入$1.25 出$10
+~ gemini/gemini-3-flash-preview  [gemini/chat] 入$0.5 出$3
+~ gemini/gemini-3.1-flash-lite  [gemini/chat] 入$0.25 出$1.5
+~ gemini/gemini-3.1-pro-preview  [gemini/chat] 入$2 出$12
+~ gemini/gemini-3.1-pro-preview-customtools  [gemini/chat] 入$2 出$12
+~ gemini/gemini-3.5-flash  [gemini/chat] 入$1.5 出$9
+~ gemini/gemini-3.5-flash-lite  [gemini/chat] 入$0.3 出$2.5
+~ gemini/gemini-3.6-flash  [gemini/chat] 入$0.75 出$3.75
+~ gemini/gemini-4-argon  [gemini/chat] 入$4 出$20
+~ gemini/gemini-4-carbon  [gemini/chat] 入$4 出$20
+~ gemini/gemini-robotics-er-2-preview  [gemini/chat] 入$1 出$5
+~ github_copilot/gemini-4-carbon  [github_copilot/chat] 入$4 出$20
+~ gpt-5  [openai/chat] 入$1.25 出$10
+~ gpt-5-2025-08-07  [openai/chat] 入$1.25 出$10
+~ gpt-5-pro  [openai/responses] 入$15 出$120
+~ gpt-5-pro-2025-10-06  [openai/responses] 入$15 出$120
+~ gpt-5.1  [openai/chat] 入$1.25 出$10
+~ gpt-5.1-2025-11-13  [openai/chat] 入$1.25 出$10
+~ gpt-5.3-codex  [openai/responses] 入$1.75 出$14
+~ gpt-5.6  [openai/chat] 入$5 出$30
+~ gpt-5.6-sol  [openai/chat] 入$5 出$30
+~ gpt-6.2-sol  [openai/chat] 入$2 出$10
+~ gpt-daybreak-blue-latest  [openai/responses] 入$5 出$30
+~ mistral/devstral-latest  [mistral/chat] 入$0.4 出$2
+~ mistral/devstral-medium-latest  [mistral/chat] 入$0.4 出$2
+~ mistral/devstral-small-latest  [mistral/chat] 入$0.1 出$0.3
+~ mistral/glm-5-2  [mistral/chat] 入$1.4 出$4.4
+~ mistral/magistral-medium-latest  [mistral/chat] 入$1.5 出$7.5
+~ mistral/magistral-small-latest  [mistral/chat] 入$0.15 出$0.6
+~ mistral/mistral-medium-latest  [mistral/chat] 入$1.5 出$7.5
+~ mistral/open-mistral-nemo  [mistral/chat] 入$0.3 出$0.3
+~ mistral/pixtral-large-latest  [mistral/chat] 入$2 出$6
+~ mistral/voxtral-mini-latest  [mistral/audio_transcription] 入- 出-
+~ mistral/voxtral-mini-realtime-latest  [mistral/audio_transcription] 入- 出-
+~ o3  [openai/chat] 入$2 出$8
+~ o3-2025-04-16  [openai/chat] 入$2 出$8
+~ o3-pro  [openai/responses] 入$20 出$80
+~ o3-pro-2025-06-10  [openai/responses] 入$20 出$80
+~ opencode_go/gemini-4-argon  [opencode_go/chat] 入$4 出$20
+~ perplexity/pplx-decider-flash-latest  [/] 入- 出-
+~ perplexity/pplx-decider-flash-v1.3  [perplexity/evaluation] 入$0.01 出$0
+~ perplexity/pplx-decider-latest  [/] 入- 出-
+~ perplexity/pplx-decider-v1.3  [perplexity/evaluation] 入$0.02 出$0
+~ replicate/google/gemini-4-carbon  [replicate/chat] 入$4 出$20
+~ runwayml/kling_4  [runwayml/video_generation] 入- 出-
+~ together_ai/Qwen/Qwen2.5-7B-Instruct-Turbo  [together_ai/chat] 入$0.3 出$0.3
+~ together_ai/Qwen/Qwen3.8-Flash  [together_ai/chat] 入$0.15 出$0.47
+~ together_ai/arcee-ai/trinity-mini  [together_ai/chat] 入$0.045 出$0.15
+~ together_ai/meta-llama/Llama-3.1-405B-Instruct  [together_ai/chat] 入$3.5 出$3.5
+~ together_ai/meta-llama/Meta-Llama-3.1-8B  [together_ai/completion] 入$0.2 出$0.2
+~ together_ai/moonshotai/Kimi-K2.5-fp4  [together_ai/chat] 入$0.5 出$2.8
+~ us-gov.openai.gpt-5.4  [bedrock_converse/chat] 入$3.375 出$20.25
+~ us-gov.openai.gpt-5.6-luna  [bedrock_converse/chat] 入$0.27 出$1.62
+~ us-gov.openai.gpt-5.6-terra  [bedrock_converse/chat] 入$2.7 出$16.2
+~ vertex_ai/claude-fable-5  [vertex_ai-anthropic_models/chat] 入$10 出$50
+~ vertex_ai/claude-fable-5-1  [vertex_ai-anthropic_models/chat] 入$10 出$50
+~ vertex_ai/claude-fable-5-1@default  [vertex_ai-anthropic_models/chat] 入$10 出$50
+~ vertex_ai/claude-fable-5-2  [vertex_ai-anthropic_models/chat] 入$8 出$40
+~ vertex_ai/claude-fable-5-2@default  [vertex_ai-anthropic_models/chat] 入$8 出$40
+~ vertex_ai/claude-fable-5@default  [vertex_ai-anthropic_models/chat] 入$10 出$50
+~ vertex_ai/claude-haiku-4-5  [vertex_ai-anthropic_models/chat] 入$1 出$5
+~ vertex_ai/claude-haiku-4-5@20251001  [vertex_ai-anthropic_models/chat] 入$1 出$5
+~ vertex_ai/claude-opus-4-5  [vertex_ai-anthropic_models/chat] 入$5 出$25
+~ vertex_ai/claude-opus-4-5@20251101  [vertex_ai-anthropic_models/chat] 入$5 出$25
+~ vertex_ai/claude-opus-4-6  [vertex_ai-anthropic_models/chat] 入$5 出$25
+~ vertex_ai/claude-opus-4-6@default  [vertex_ai-anthropic_models/chat] 入$5 出$25
+~ vertex_ai/claude-opus-4-7  [vertex_ai-anthropic_models/chat] 入$5 出$25
+~ vertex_ai/claude-opus-4-7@default  [vertex_ai-anthropic_models/chat] 入$5 出$25
+~ vertex_ai/claude-opus-4-8  [vertex_ai-anthropic_models/chat] 入$5 出$25
+~ vertex_ai/claude-opus-4-8@default  [vertex_ai-anthropic_models/chat] 入$5 出$25
+~ vertex_ai/claude-opus-5  [vertex_ai-anthropic_models/chat] 入$5 出$25
+~ vertex_ai/claude-opus-5@default  [vertex_ai-anthropic_models/chat] 入$5 出$25
+~ vertex_ai/claude-sonnet-4-5  [vertex_ai-anthropic_models/chat] 入$3 出$15
+~ vertex_ai/claude-sonnet-4-5@20250929  [vertex_ai-anthropic_models/chat] 入$3 出$15
+~ vertex_ai/claude-sonnet-5  [vertex_ai-anthropic_models/chat] 入$2 出$10
+~ vertex_ai/claude-sonnet-5@default  [vertex_ai-anthropic_models/chat] 入$2 出$10
+~ vertex_ai/gemini-2.0-flash  [vertex_ai/chat] 入$0.15 出$0.6
+~ vertex_ai/gemini-2.0-flash-lite  [vertex_ai/chat] 入$0.075 出$0.3
+~ vertex_ai/gemini-3-flash-preview  [vertex_ai/chat] 入$0.5 出$3
+~ vertex_ai/gemini-3.1-flash-lite  [vertex_ai-language-models/chat] 入$0.25 出$1.5
+~ vertex_ai/gemini-3.1-pro-preview  [vertex_ai/chat] 入$2 出$12 图$0.00012
+~ vertex_ai/gemini-3.1-pro-preview-customtools  [vertex_ai/chat] 入$2 出$12 图$0.00012
+~ vertex_ai/gemini-3.5-flash  [vertex_ai/chat] 入$1.5 出$9
+~ vertex_ai/gemini-3.5-flash-lite  [vertex_ai-language-models/chat] 入$0.3 出$2.5
+~ vertex_ai/gemini-3.5-transcribe-live  [vertex_ai/audio_transcription] 入- 出$21
+~ vertex_ai/gemini-3.6-flash  [vertex_ai/chat] 入$0.75 出$3.75
+~ vertex_ai/gemini-4-argon  [vertex_ai/chat] 入$4 出$20
+~ vertex_ai/gemini-4-carbon  [vertex_ai/chat] 入$4 出$20
+~ vertex_ai/gemini-robotics-er-2-preview  [vertex_ai/chat] 入$1 出$5
+~ voyage/rerank-2  [voyage/rerank] 入$0.05 出$0
+~ voyage/rerank-2-lite  [voyage/rerank] 入$0.02 出$0
+~ voyage/rerank-2.5  [voyage/rerank] 入$0.05 出$0
+~ voyage/rerank-2.5-lite  [voyage/rerank] 入$0.02 出$0
+~ voyage/voyage-finance-2  [voyage/embedding] 入$0.12 出$0
+~ voyage/voyage-law-2  [voyage/embedding] 入$0.12 出$0
+
+--- 补丁变更（add-on-data.json）---
++ 新增补丁 dashscope/stepfun/step-5  [dashscope/chat] 入$1.167 出$3.333
+~ 修正补丁 dashscope/MiniMax-M2.5  [dashscope/chat] 入$0.35 出$1.4
+~ 修正补丁 dashscope/deepseek-v4-flash-0731  [dashscope/chat] 入$0.5 出$1.5
+~ 修正补丁 dashscope/deepseek-v4-pro  [dashscope/chat] 入$2 出$4
+~ 修正补丁 dashscope/deepseek-v4-pro-0813  [dashscope/chat] 入$1.5 出$4.5
+~ 修正补丁 dashscope/glm-5  [dashscope/chat] 入$0.6667 出$3
+~ 修正补丁 dashscope/glm-5.1  [dashscope/chat] 入$1 出$4
+~ 修正补丁 dashscope/glm-5.2  [dashscope/chat] 入$1.333 出$4.667
+~ 修正补丁 dashscope/glm-5.3  [dashscope/chat] 入$1.333 出$4.667
+~ 修正补丁 dashscope/glm-5.3-prime  [dashscope/chat] 入$2.667 出$9.333
+~ 修正补丁 dashscope/kimi-k2.5  [dashscope/chat] 入$0.6667 出$3.5
+~ 修正补丁 dashscope/kimi-k2.6  [dashscope/chat] 入$1.083 出$4.5
+~ 修正补丁 dashscope/kimi-k2.7-code  [dashscope/chat] 入$1.083 出$4.5
+~ 修正补丁 dashscope/kimi-k3  [dashscope/chat] 入$3.333 出$16.67
+~ 修正补丁 dashscope/kimi-k3.1-pro  [dashscope/chat] 入$2.167 出$11.33
+~ 修正补丁 dashscope/qwen-flash  [dashscope/chat] 入$0.025 出$0.25
+~ 修正补丁 dashscope/qwen-flash-2025-07-28  [dashscope/chat] 入$0.025 出$0.25
+~ 修正补丁 dashscope/qwen-flash-character  [dashscope/chat] 入$0.04167 出$0.25
+~ 修正补丁 dashscope/qwen-flash-character-2026-02-26  [dashscope/chat] 入$0.03 出$0.25
+~ 修正补丁 dashscope/qwen-long  [dashscope/chat] 入$0.08333 出$0.3333
+~ 修正补丁 dashscope/qwen-max  [dashscope/chat] 入$0.4 出$1.6
+~ 修正补丁 dashscope/qwen-plus  [dashscope/chat] 入$0.1333 出$0.3333
+~ 修正补丁 dashscope/qwen-plus-2025-01-25  [dashscope/chat] 入$0.1333 出$0.3333
+~ 修正补丁 dashscope/qwen-plus-2025-04-28  [dashscope/chat] 入$0.1333 出$0.3333
+~ 修正补丁 dashscope/qwen-plus-2025-07-14  [dashscope/chat] 入$0.1333 出$0.3333
+~ 修正补丁 dashscope/qwen-plus-2025-12-01  [dashscope/chat] 入$0.1333 出$0.3333
+~ 修正补丁 dashscope/qwen-plus-character  [dashscope/chat] 入$0.1333 出$0.3333
+~ 修正补丁 dashscope/qwen-plus-latest  [dashscope/chat] 入$0.1333 出$0.3333
+~ 修正补丁 dashscope/qwen3-coder-flash  [dashscope/chat] 入$0.1667 出$0.6667
+~ 修正补丁 dashscope/qwen3-coder-flash-2025-07-28  [dashscope/chat] 入$0.1667 出$0.6667
+~ 修正补丁 dashscope/qwen3-vl-plus  [dashscope/chat] 入$0.1667 出$1.667
+~ 修正补丁 dashscope/qwen3.5-122b-a10b  [dashscope/chat] 入$0.1333 出$1.067
+~ 修正补丁 dashscope/qwen3.5-27b  [dashscope/chat] 入$0.1 出$0.8
+~ 修正补丁 dashscope/qwen3.5-35b-a3b  [dashscope/chat] 入$0.06667 出$0.5333
+~ 修正补丁 dashscope/qwen3.5-397b-a17b  [dashscope/chat] 入$0.2 出$1.2
+~ 修正补丁 dashscope/qwen3.5-flash  [dashscope/chat] 入$0.03333 出$0.3333
+~ 修正补丁 dashscope/qwen3.5-flash-2026-02-23  [dashscope/chat] 入$0.03333 出$0.3333
+~ 修正补丁 dashscope/qwen3.5-plus  [dashscope/chat] 入$0.1333 出$0.8
+~ 修正补丁 dashscope/qwen3.5-plus-2026-02-15  [dashscope/chat] 入$0.1333 出$0.8
+~ 修正补丁 dashscope/qwen3.5-plus-2026-04-20  [dashscope/chat] 入$0.1333 出$0.8
+~ 修正补丁 dashscope/qwen3.6-27b  [dashscope/chat] 入$0.5 出$3
+~ 修正补丁 dashscope/qwen3.6-35b-a3b  [dashscope/chat] 入$0.3 出$1.8
+~ 修正补丁 dashscope/qwen3.6-flash  [dashscope/chat] 入$0.2 出$1.2
+~ 修正补丁 dashscope/qwen3.6-flash-2026-04-16  [dashscope/chat] 入$0.2 出$1.2
+~ 修正补丁 dashscope/qwen3.6-plus  [dashscope/chat] 入$0.3333 出$2
+~ 修正补丁 dashscope/qwen3.6-plus-2026-04-02  [dashscope/chat] 入$0.3333 出$2
+~ 修正补丁 dashscope/qwen3.7-flash  [dashscope/chat] 入$0.03333 出$0.1333
+~ 修正补丁 dashscope/qwen3.7-flash-2026-07-15  [dashscope/chat] 入$0.03333 出$0.1333
+~ 修正补丁 dashscope/qwen3.7-max  [dashscope/chat] 入$2 出$6
+~ 修正补丁 dashscope/qwen3.7-max-2026-05-17  [dashscope/chat] 入$2 出$6
+~ 修正补丁 dashscope/qwen3.7-max-2026-05-20  [dashscope/chat] 入$2 出$6
+~ 修正补丁 dashscope/qwen3.7-max-2026-06-08  [dashscope/chat] 入$2 出$6
+~ 修正补丁 dashscope/qwen3.7-max-preview  [dashscope/chat] 入$2 出$6
+~ 修正补丁 dashscope/qwen3.7-plus  [dashscope/chat] 入$0.3333 出$1.333
+~ 修正补丁 dashscope/qwen3.7-plus-2026-05-26  [dashscope/chat] 入$0.3333 出$1.333
+~ 修正补丁 dashscope/qwen3.8-2.4t-a95b  [dashscope/chat] 入$2 出$6
+~ 修正补丁 dashscope/qwen3.8-27b  [dashscope/chat] 入$0.5 出$2
+~ 修正补丁 dashscope/qwen3.8-flash  [dashscope/chat] 入$0.1333 出$0.45
+~ 修正补丁 dashscope/qwen3.8-max  [dashscope/chat] 入$2 出$6
+~ 修正补丁 dashscope/qwen3.8-max-0902  [dashscope/chat] 入$2 出$6
+
