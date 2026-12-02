@@ -1,0 +1,118 @@
+===== 2026-12-02 21:31:10 更新 =====
+新增 21 / 减少 0 / 变更 86
+
+--- 新增模型（21）---
++ bedrock_mantle/openai.gpt-6-cyber  [bedrock_mantle/responses] 入$22 出$110
++ bedrock_mantle/openai.gpt-daybreak-blue-6-luna  [bedrock_mantle/responses] 入$0.11 出$0.55
++ bedrock_mantle/openai.gpt-daybreak-blue-6-sol  [bedrock_mantle/responses] 入$2.2 出$11
++ fal_ai/bria/upscale/image/exact  [fal_ai/image_generation] 入- 出- 图$0.08
++ global.amazon.ergo-1.0  [bedrock_converse/chat] 入$1 出$3
++ global.openai.gpt-6-cyber  [bedrock_converse/chat] 入$20 出$100
++ global.openai.gpt-daybreak-blue-6-luna  [bedrock_converse/chat] 入$0.1 出$0.5
++ global.openai.gpt-daybreak-blue-6-sol  [bedrock_converse/chat] 入$2 出$10
++ gmi/tencent/hy4-flash  [gmi/chat] 入$0.07 出$0.281
++ gnani/timbre-v2.5  [gnani/audio_speech] 入- 出-
++ gnani/timbre-v3.0  [gnani/audio_speech] 入- 出-
++ jina-clip-v2  [jina_ai/embedding] 入$0.05 出$0
++ jina-embeddings-v3  [jina_ai/embedding] 入$0.05 出$0
++ jina-reranker-v3  [jina_ai/rerank] 入$0.05 出$0
++ mistral/glm-5-latest  [mistral/chat] 入$1.4 出$4.4
++ perplexity_orchestrator/google/gemini-4-hydrogen  [perplexity_orchestrator/chat] 入$1.5 出$7.5
++ perplexity_orchestrator/google/gemini-4-neon  [perplexity_orchestrator/chat] 入$3 出$15
++ us.amazon.ergo-1.0  [bedrock_converse/chat] 入$1.1 出$3.3
++ us.openai.gpt-6-cyber  [bedrock_converse/chat] 入$22 出$110
++ us.openai.gpt-daybreak-blue-6-luna  [bedrock_converse/chat] 入$0.11 出$0.55
++ us.openai.gpt-daybreak-blue-6-sol  [bedrock_converse/chat] 入$2.2 出$11
+
+--- 发生变更（86）---
+~ anthropic.claude-haiku-5-5  [bedrock_converse/chat] 入$0.1 出$0.5
+~ anthropic.claude-opus-5-5  [bedrock_converse/chat] 入$4 出$20
+~ apac.anthropic.claude-haiku-5-5  [bedrock_converse/chat] 入$0.11 出$0.55
+~ apac.anthropic.claude-opus-5-5  [bedrock_converse/chat] 入$4.4 出$22
+~ au.anthropic.claude-haiku-5-5  [bedrock_converse/chat] 入$0.11 出$0.55
+~ au.anthropic.claude-opus-5-5  [bedrock_converse/chat] 入$4.4 出$22
+~ azure/apac/gpt-6.2-astra  [azure/chat] 入$9.6 出$48
+~ azure/eu/gpt-6.2-astra  [azure/chat] 入$9.6 出$48
+~ azure/gpt-6-luna  [azure/chat] 入$0.1 出$0.5
+~ azure/gpt-6-luna-2026-09-22  [azure/chat] 入$0.1 出$0.5
+~ azure/gpt-6.1-terra  [azure/chat] 入$1 出$5
+~ azure/gpt-6.2-astra  [azure/chat] 入$8 出$40
+~ azure/us/gpt-6.2-astra  [azure/chat] 入$8.8 出$44
+~ azure_ai/claude-haiku-5-5  [azure_ai/chat] 入$0.1 出$0.5
+~ azure_ai/claude-opus-5-5  [azure_ai/chat] 入$4 出$20
+~ azure_ai/claude-opus-5-5-fast  [azure_ai/chat] 入$8 出$40
+~ azure_ai/gpt-6-luna  [azure_ai/chat] 入$0.1 出$0.5
+~ azure_ai/gpt-6.1-terra  [azure_ai/chat] 入$1 出$5
+~ bedrock/claude_platform/claude-haiku-5-5  [bedrock/chat] 入$0.1 出$0.5
+~ bedrock/claude_platform/claude-opus-5-5  [bedrock/chat] 入$4 出$20
+~ bedrock/mantle/anthropic.claude-opus-5-5  [bedrock/chat] 入$4.4 出$22
+~ bedrock/us-gov-east-1/anthropic.claude-haiku-5-5  [bedrock/chat] 入$0.12 出$0.6
+~ bedrock/us-gov-east-1/anthropic.claude-opus-5-5  [bedrock/chat] 入$4.8 出$24
+~ bedrock/us-gov-west-1/anthropic.claude-haiku-5-5  [bedrock/chat] 入$0.12 出$0.6
+~ bedrock/us-gov-west-1/anthropic.claude-opus-5-5  [bedrock/chat] 入$4.8 出$24
+~ bedrock/us-gov-west-1/meta.llama3-70b-instruct-v1:0  [bedrock/chat] 入$2.65 出$3.5
+~ bedrock/us-gov-west-1/meta.llama3-8b-instruct-v1:0  [bedrock/chat] 入$0.3 出$0.6
+~ bedrock_mantle/anthropic.claude-haiku-5-5  [bedrock_mantle/chat] 入$0.11 出$0.55
+~ bedrock_mantle/anthropic.claude-opus-5-5  [bedrock_mantle/chat] 入$4.4 出$22
+~ bedrock_mantle/us-gov-west-1/anthropic.claude-haiku-5-5  [bedrock_mantle/chat] 入$0.12 出$0.6
+~ bedrock_mantle/us-gov-west-1/anthropic.claude-opus-5-5  [bedrock_mantle/chat] 入$4.8 出$24
+~ ca.anthropic.claude-haiku-5-5  [bedrock_converse/chat] 入$0.11 出$0.55
+~ claude-haiku-5-5  [anthropic/chat] 入$0.1 出$0.5
+~ claude-opus-5-5  [anthropic/chat] 入$4 出$20
+~ databricks/databricks-claude-haiku-5-5  [databricks/chat] 入$0.1 出$0.5
+~ databricks/databricks-claude-opus-5-5  [databricks/chat] 入$4 出$20
+~ databricks/databricks-gemini-4-argon  [databricks/chat] 入$5 出$25
+~ databricks/databricks-gemini-4-carbon  [databricks/chat] 入$5 出$25
+~ databricks/databricks-gpt-5-6-sol  [databricks/chat] 入$5 出$30
+~ databricks/system.ai.gemini-4-carbon  [databricks/chat] 入$5 出$25
+~ databricks/system.ai.gemini-4-neon  [databricks/chat] 入$3.75 出$18.75
+~ eu.anthropic.claude-haiku-5-5  [bedrock_converse/chat] 入$0.11 出$0.55
+~ eu.anthropic.claude-opus-5-5  [bedrock_converse/chat] 入$4.4 出$22
+~ fireworks_ai/accounts/fireworks/models/inkling-2-mini  [fireworks_ai/chat] 入$0.15 出$0.5
+~ github_copilot/claude-haiku-5.5  [github_copilot/chat] 入$0.1 出$0.5
+~ github_copilot/claude-opus-5.5  [github_copilot/chat] 入$4 出$20
+~ global.anthropic.claude-haiku-5-5  [bedrock_converse/chat] 入$0.1 出$0.5
+~ global.anthropic.claude-opus-5-5  [bedrock_converse/chat] 入$4 出$20
+~ gpt-live-1  [openai/realtime] 入- 出-
+~ gpt-realtime-2  [openai/realtime] 入$4 出$24
+~ huawei_maas/deepseek-v4.1-flash-1017  [huawei_maas/chat] 入$0.3 出$1.2
+~ jina-embeddings-v5-omni-nano  [jina_ai/embedding] 入$0.02 出$0
+~ jina-embeddings-v5-omni-small  [jina_ai/embedding] 入$0.05 出$0
+~ jp.anthropic.claude-haiku-5-5  [bedrock_converse/chat] 入$0.11 出$0.55
+~ jp.anthropic.claude-opus-5-5  [bedrock_converse/chat] 入$4.4 出$22
+~ kyma/claude-haiku-5.5  [kyma/chat] 入$0.135 出$0.675
+~ kyma/claude-opus-5.5  [kyma/chat] 入$5.4 出$27
+~ mistral/voxtral-small-2507  [mistral/chat] 入$0.1 出$0.3
+~ mistral/voxtral-small-latest  [mistral/chat] 入$0.1 出$0.3
+~ nvidia_nim/minimaxai/minimax-m3.1-flash  [nvidia_nim/chat] 入- 出-
+~ opencode_go/claude-haiku-5-5  [opencode_go/chat] 入$0.1 出$0.5
+~ perplexity/anthropic/claude-fable-5-2  [perplexity/responses] 入$8 出$40
+~ perplexity/anthropic/claude-haiku-5-5  [perplexity/responses] 入$0.1 出$0.5
+~ perplexity/anthropic/claude-opus-5-5  [perplexity/responses] 入$4 出$20
+~ perplexity/anthropic/claude-sonnet-5-5  [perplexity/responses] 入$2 出$10
+~ perplexity/openai/gpt-5.6-luna  [perplexity/responses] 入$0.2 出$1.2
+~ perplexity/openai/gpt-5.6-sol  [perplexity/responses] 入$4 出$20
+~ perplexity/openai/gpt-5.6-terra  [perplexity/responses] 入$2 出$12
+~ perplexity/openai/gpt-6-astra  [perplexity/responses] 入$10 出$50
+~ perplexity/openai/gpt-6-luna  [perplexity/responses] 入$0.1 出$0.5
+~ perplexity/openai/gpt-6-sol  [perplexity/responses] 入$2 出$10
+~ perplexity/openai/gpt-6.1-sol  [perplexity/responses] 入$2 出$10
+~ perplexity_orchestrator/anthropic/claude-haiku-5-5  [perplexity_orchestrator/chat] 入$0.1 出$0.5
+~ perplexity_orchestrator/anthropic/claude-opus-5-5  [perplexity_orchestrator/chat] 入$4 出$20
+~ together_ai/MiniMaxAI/MiniMax-M3  [together_ai/chat] 入$0.3 出$1.2
+~ together_ai/deepseek-ai/DeepSeek-V4.1-Flash  [together_ai/chat] 入$0.3 出$1.2
+~ together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017  [together_ai/chat] 入$0.3 出$1.2
+~ together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast  [together_ai/chat] 入$0.6 出$2.4
+~ us-gov.anthropic.claude-haiku-5-5  [bedrock_converse/chat] 入$0.12 出$0.6
+~ us-gov.anthropic.claude-opus-5-5  [bedrock_converse/chat] 入$4.8 出$24
+~ us.anthropic.claude-haiku-5-5  [bedrock_converse/chat] 入$0.11 出$0.55
+~ us.anthropic.claude-opus-5-5  [bedrock_converse/chat] 入$4.4 出$22
+~ vertex_ai/claude-haiku-5-5  [vertex_ai-anthropic_models/chat] 入$0.1 出$0.5
+~ vertex_ai/claude-haiku-5-5@default  [vertex_ai-anthropic_models/chat] 入$0.1 出$0.5
+~ vertex_ai/claude-opus-5-5  [vertex_ai-anthropic_models/chat] 入$4 出$20
+~ vertex_ai/claude-opus-5-5@default  [vertex_ai-anthropic_models/chat] 入$4 出$20
+
+--- 补丁变更（add-on-data.json）---
++ 新增补丁 dashscope/ZHIPU/GLM-5.4  [dashscope/chat] 入$1.333 出$4.667
++ 新增补丁 zai/glm-5.4  [zai/chat] 入$1.4 出$4.4
+
