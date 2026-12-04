@@ -1,0 +1,143 @@
+===== 2026-12-04 21:31:31 更新 =====
+新增 76 / 减少 0 / 变更 55
+
+--- 新增模型（76）---
++ azure_ai/eu/grok-4-1-fast-non-reasoning  [azure_ai/chat] 入$0.22 出$0.55
++ azure_ai/eu/grok-4-1-fast-reasoning  [azure_ai/chat] 入$0.22 出$0.55
++ azure_ai/us/grok-4-1-fast-non-reasoning  [azure_ai/chat] 入$0.22 出$0.55
++ azure_ai/us/grok-4-1-fast-reasoning  [azure_ai/chat] 入$0.22 出$0.55
++ elevenlabs/scribe_v3_live  [elevenlabs/audio_transcription] 入- 出-
++ elevenlabs/scribe_v3_live/keyterms  [elevenlabs/audio_transcription] 入- 出-
++ fal_ai/blackforestlabs/flux-3.1/edit-image  [fal_ai/image_generation] 入- 出- 图$0.03
++ fal_ai/blackforestlabs/flux-3.1/fast/edit-image  [fal_ai/image_generation] 入- 出- 图$0.015
++ fal_ai/blackforestlabs/flux-3.1/fast/text-to-image  [fal_ai/image_generation] 入- 出- 图$0.015
++ fal_ai/blackforestlabs/flux-3.1/text-to-image  [fal_ai/image_generation] 入- 出- 图$0.03
++ fal_ai/fal-ai/hunyuan-3d/v3.1/pro/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/fal-ai/hunyuan-3d/v3.1/pro/text-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/fal-ai/hunyuan-3d/v3.1/rapid/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/fal-ai/hunyuan-3d/v3.1/rapid/text-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/fal-ai/hunyuan3d-v3/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/fal-ai/hunyuan3d-v3/text-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/fal-ai/meshy/rigging  [fal_ai/image_generation] 入- 出-
++ fal_ai/fal-ai/meshy/rigging/multi-animation  [fal_ai/image_generation] 入- 出-
++ fal_ai/fal-ai/meshy/v6-preview/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/fal-ai/meshy/v6-preview/text-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/fal-ai/meshy/v6/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/fal-ai/meshy/v6/text-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/hitem3d/hi3d/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/hitem3d/hi3d/multi-view-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/hitem3d/hi3d/multicolor  [fal_ai/image_generation] 入- 出-
++ fal_ai/hitem3d/hi3d/split  [fal_ai/image_generation] 入- 出-
++ fal_ai/hitem3d/hi3d/texture  [fal_ai/image_generation] 入- 出-
++ fal_ai/hitem3d/hi3d/v3.0/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/hitem3d/hi3d/v3.0/multi-view-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/hunyuan-3d/v3.6/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/hunyuan-3d/v3.6/text-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/hyper3d/lowpoly/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/hyper3d/lowpoly/mesh-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/hyper3d/lowpoly/text-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/hyper3d/rigging  [fal_ai/image_generation] 入- 出-
++ fal_ai/meshy/n1/retexture  [fal_ai/image_generation] 入- 出-
++ fal_ai/meshy/relief  [fal_ai/image_generation] 入- 出-
++ fal_ai/meshy/rigging  [fal_ai/image_generation] 入- 出-
++ fal_ai/meshy/rigging/multi-animation  [fal_ai/image_generation] 入- 出-
++ fal_ai/meshy/t2.5/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/meshy/t2.5/text-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/meshy/t2/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/meshy/t2/text-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/meshy/v6-lite/retexture  [fal_ai/image_generation] 入- 出-
++ fal_ai/meshy/v6/retexture  [fal_ai/image_generation] 入- 出-
++ fal_ai/meshy/v7.1/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/meshy/v7.1/multi-image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/meshy/v7.1/text-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/microsoft/moge-2  [fal_ai/image_generation] 入- 出-
++ fal_ai/microsoft/moge-3  [fal_ai/image_generation] 入- 出-
++ fal_ai/tripo3d/h3.1/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/tripo3d/h3.1/multiview-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/tripo3d/h3.1/text-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/tripo3d/p1/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/tripo3d/p1/text-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/tripo3d/p2/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/tripo3d/p2/text-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/tripo3d/tripo/remesh  [fal_ai/image_generation] 入- 出-
++ fal_ai/tripo3d/tripo/segment  [fal_ai/image_generation] 入- 出-
++ fal_ai/tripo3d/tripo/v2.5/image-to-3d  [fal_ai/image_generation] 入- 出-
++ fal_ai/tripo3d/tripo/v2.5/multiview-to-3d  [fal_ai/image_generation] 入- 出-
++ lyceum/deepseek/deepseek-v4-flash-0731  [lyceum/chat] 入$0.25 出$0.3
++ lyceum/deepseek/deepseek-v4.1-flash  [lyceum/chat] 入$0.33 出$1.3
++ lyceum/deepseek/deepseek-v4.1-flash-1017  [lyceum/chat] 入$0.33 出$1.3
++ lyceum/minimax/minimax-m3.1-flash  [lyceum/chat] 入$0.3 出$1.2
++ lyceum/moonshotai/kimi-k2.7-code  [lyceum/chat] 入$1.25 出$4.5
++ lyceum/moonshotai/kimi-k3.1-pro  [lyceum/chat] 入$2 出$10
++ lyceum/qwen/qwen3-embedding-8b  [lyceum/embedding] 入$0.02 出$0
++ lyceum/qwen/qwen3.8-2.4t-a95b  [lyceum/chat] 入$2.5 出$6
++ lyceum/qwen/qwen3.8-27b  [lyceum/chat] 入$0.4 出$2.4
++ lyceum/qwen/qwen3.8-27b-instant  [lyceum/chat] 入$0.4 出$2.4
++ lyceum/z-ai/glm-5.3  [lyceum/chat] 入$1.4 出$4.4
++ lyceum/z-ai/glm-5.3-flash  [lyceum/chat] 入$0.2 出$0.5
++ lyceum/z-ai/glm-5.3-flash-instant  [lyceum/chat] 入$0.2 出$0.5
++ lyceum/z-ai/glm-5.3-instant  [lyceum/chat] 入$1.4 出$4.4
++ scx-ai/GLM-5.4  [scx-ai/chat] 入$1.4 出$4.4
+
+--- 发生变更（55）---
+~ azure/gpt-astra-latest  [/] 入- 出-
+~ azure/gpt-sol-latest  [/] 入- 出-
+~ azure/us-gov/text-embedding-3-large  [azure/embedding] 入$0.163 出$0
+~ azure/us-gov/text-embedding-3-small  [azure/embedding] 入$0.025 出$0
+~ azure_ai/Cohere-Embed-V5-Fast  [azure_ai/embedding] 入$0.08 出$0
+~ azure_ai/Cohere-Embed-V5-Pro  [azure_ai/embedding] 入$0.12 出$0
+~ azure_ai/Cohere-command-a-plus-05-2026  [azure_ai/chat] 入$0.8 出$3.2
+~ azure_ai/Cohere-parse-v5  [azure_ai/ocr] 入- 出-
+~ azure_ai/DeepSeek-V4-Flash-0731  [azure_ai/chat] 入$0.44 出$1.32
+~ azure_ai/claude-sonnet-4-5  [azure_ai/chat] 入$3 出$15
+~ azure_ai/cohere-command-a  [azure_ai/chat] 入$2.5 出$10
+~ azure_ai/gpt-astra-latest  [/] 入- 出-
+~ azure_ai/gpt-sol-latest  [/] 入- 出-
+~ baseten/zai-org/GLM-5.4  [baseten/chat] 入$1.4 出$4.4
+~ bedrock/gpt-astra-latest  [/] 入- 出-
+~ bedrock/gpt-sol-latest  [/] 入- 出-
+~ bedrock_mantle/gpt-astra-latest  [/] 入- 出-
+~ bedrock_mantle/gpt-sol-latest  [/] 入- 出-
+~ chatgpt/gpt-5.6-sol  [chatgpt/responses] 入- 出-
+~ chatgpt/gpt-5.6-terra  [chatgpt/responses] 入- 出-
+~ databricks/databricks-bge-large-en  [databricks/embedding] 入$0.1 出$0
+~ databricks/databricks-claude-sonnet-4-5  [databricks/chat] 入$3 出$15
+~ databricks/databricks-deepseek-v4-1-flash-1017  [databricks/chat] 入$0.3 出$1.2
+~ databricks/databricks-gemma-3-12b  [databricks/chat] 入$0.15 出$0.5
+~ databricks/databricks-gpt-oss-120b  [databricks/chat] 入$0.15 出$0.6
+~ databricks/databricks-gpt-oss-20b  [databricks/chat] 入$0.07 出$0.3
+~ databricks/databricks-grok-4-6  [databricks/chat] 入$2 出$6
+~ databricks/databricks-grok-4-7  [databricks/chat] 入$2 出$6
+~ databricks/databricks-gte-large-en  [databricks/embedding] 入$0.13 出$0
+~ databricks/databricks-kimi-k3-1-pro  [databricks/chat] 入$2 出$10
+~ databricks/databricks-llama-4-maverick  [databricks/chat] 入$0.5 出$1.5
+~ databricks/databricks-meta-llama-3-1-8b-instruct  [databricks/chat] 入$0.15 出$0.45
+~ databricks/databricks-meta-llama-3-3-70b-instruct  [databricks/chat] 入$0.5 出$1.5
+~ databricks/databricks-openjev-qwen35-4b  [databricks/evaluation] 入$0.042 出$0
+~ databricks/databricks-qwen3-embedding-0-6b  [databricks/embedding] 入$0.02002 出$0
+~ databricks/databricks-qwen3-next-80b-a3b-instruct  [databricks/chat] 入$0.15 出$1.2
+~ github_copilot/gpt-astra-latest  [/] 入- 出-
+~ github_copilot/gpt-sol-latest  [/] 入- 出-
+~ github_copilot/mai-code-1.1-flash  [github_copilot/responses] 入$0.2 出$1.2
+~ gpt-astra-latest  [/] 入- 出-
+~ gpt-sol-latest  [/] 入- 出-
+~ mistral/mistral-medium-2604  [mistral/chat] 入$1.5 出$7.5
+~ mistral/mistral-medium-3.5  [mistral/chat] 入$1.5 出$7.5
+~ mistral/voxtral-mini-realtime-2602  [mistral/audio_transcription] 入- 出-
+~ perplexity/google/gemini-4-argon  [perplexity/responses] 入$4 出$20
+~ perplexity/google/gemini-4-carbon  [perplexity/responses] 入$4 出$20
+~ scx-ai/Kimi-K3  [scx-ai/chat] 入$2.83 出$14.13
+~ scx-ai/Qwen3.8-Max  [scx-ai/chat] 入$1.65 出$4.99
+~ typesafe/jev-1.13.0  [typesafe/evaluation] 入$0.042 出$0
+~ typesafe/jev-1.14.0  [typesafe/evaluation] 入$0.042 出$0
+~ typesafe/jev-latest  [typesafe/evaluation] 入$0.042 出$0
+~ typesafe/jev-preview  [typesafe/evaluation] 入$0.042 出$0
+~ vertex_ai/deepseek-ai/deepseek-v4.1-flash-1017-maas  [vertex_ai-deepseek_models/chat] 入$0.3 出$1.2
+~ vertex_ai/deepseek-ai/deepseek-v4.1-flash-maas  [vertex_ai-deepseek_models/chat] 入$0.3 出$1.2
+~ wandb/deepseek-ai/DeepSeek-V4.1-Flash  [wandb/chat] 入$0.13 出$0.59
+
+--- 补丁变更（add-on-data.json）---
++ 新增补丁 dashscope/MiniMax/MiniMax-M4  [dashscope/chat] 入$0.8333 出$3.333
++ 新增补丁 dashscope/glm-5.4  [dashscope/chat] 入$1.333 出$4.667
++ 新增补丁 dashscope/qwen4-35b-a3b  [dashscope/chat] 入$0.06667 出$0.4
+
