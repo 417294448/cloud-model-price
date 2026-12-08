@@ -1,0 +1,18 @@
+===== 2026-12-08 21:31:36 更新 =====
+新增 3 / 减少 0 / 变更 8
+
+--- 新增模型（3）---
++ databricks/system.ai.amazon-ergo-1-0  [databricks/chat] 入$0 出$0
++ fal_ai/alibaba/happy-wan/image-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/alibaba/happy-wan/text-to-video  [fal_ai/video_generation] 入- 出-
+
+--- 发生变更（8）---
+~ global.amazon.ergo-1.0  [bedrock_converse/chat] 入$1 出$3
+~ global.openai.gpt-5.4  [bedrock_converse/chat] 入$2.5 出$15
+~ global.openai.gpt-5.5  [bedrock_converse/chat] 入$5 出$30
+~ runwayml/gen4_image  [runwayml/image_generation] 入- 出- 图$0.05
+~ us-gov.openai.gpt-5.4  [bedrock_converse/chat] 入$3.375 出$20.25
+~ us.amazon.ergo-1.0  [bedrock_converse/chat] 入$1.1 出$3.3
+~ us.openai.gpt-5.4  [bedrock_converse/chat] 入$2.75 出$16.5
+~ us.openai.gpt-5.5  [bedrock_converse/chat] 入$5.5 出$33
+
