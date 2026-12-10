@@ -7305,5 +7305,38 @@
     "supports_reasoning": true,
     "cache_read_input_token_cost": 3.3333333333333334e-09,
     "input_cost_per_token_cache_hit": 3.3333333333333334e-09
+  },
+  "dashscope/antdigital/ling-3.2-air": {
+    "litellm_provider": "dashscope",
+    "mode": "chat",
+    "source": "https://platform.qianwenai.com/pricing/api ; https://www.qianwenai.com/models",
+    "notes": "Tiered pricing by input length (CNY per 1M tokens):\n  all: input CNY 0.5, cache-hit CNY 0.1, output CNY 1.5 per 1M tokens\nThis entry uses the lowest tier (all); converted at 1 USD = 6.0 CNY.\nFeatures: function-calling, prefix-completion, cache",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 262144,
+    "max_tokens": 262144,
+    "input_cost_per_token": 8.333333333333333e-08,
+    "output_cost_per_token": 2.5e-07,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/responses"
+    ],
+    "supported_regions": [
+      "cn"
+    ],
+    "supports_function_calling": true,
+    "supports_response_schema": false,
+    "supports_system_messages": true,
+    "supports_prompt_caching": true,
+    "supports_assistant_prefill": true,
+    "supports_reasoning": true,
+    "cache_read_input_token_cost": 1.6666666666666667e-08,
+    "input_cost_per_token_cache_hit": 1.6666666666666667e-08
   }
 }

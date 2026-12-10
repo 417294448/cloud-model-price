@@ -1,0 +1,64 @@
+===== 2026-12-10 21:31:43 更新 =====
+新增 36 / 减少 4 / 变更 12
+
+--- 新增模型（36）---
++ databricks/databricks-glm-5-4  [databricks/chat] 入$1.4 出$4.4
++ fal_ai/alibaba/happy-wan/us/prime/image-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/alibaba/happy-wan/us/prime/text-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/blackforestlabs/flux-3.1/image-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/blackforestlabs/flux-3.1/reference-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/blackforestlabs/flux-3.1/text-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/google/nano-banana-3  [fal_ai/image_generation] 入- 出-
++ fal_ai/google/nano-banana-3/dense-perception  [fal_ai/image_generation] 入- 出-
++ fal_ai/google/nano-banana-3/edit  [fal_ai/image_generation] 入- 出-
++ fal_ai/google/nano-banana-3/layer-decomposition  [fal_ai/image_generation] 入- 出-
++ fal_ai/google/nano-banana-3/segment  [fal_ai/image_generation] 入- 出-
++ fal_ai/google/nano-banana-3/svg-layering  [fal_ai/image_generation] 入- 出-
++ fal_ai/google/nano-banana-3/upsample  [fal_ai/image_generation] 入- 出-
++ fal_ai/recraft/remove-background  [fal_ai/image_generation] 入- 出- 图$0.01
++ fal_ai/sand-ai/magi-2/image-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/sand-ai/magi-2/reference-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/sand-ai/magi-2/text-to-video  [fal_ai/video_generation] 入- 出-
++ fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot  [fireworks_ai/chat] 入$0.075 出$0.3
++ fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot  [fireworks_ai/chat] 入$0.225 出$0.9
++ fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-us-spot  [fireworks_ai/chat] 入$0.225 出$0.9
++ fireworks_ai/accounts/fireworks/routers/ember-1-spot  [fireworks_ai/chat] 入$1.5 出$7.5
++ fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot  [fireworks_ai/chat] 入$0.0375 出$0.125
++ fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot  [fireworks_ai/chat] 入$0.075 出$0.25
++ fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us-spot  [fireworks_ai/chat] 入$0.1125 出$0.375
++ fireworks_ai/accounts/fireworks/routers/glm-5p3-flex-spot  [fireworks_ai/chat] 入$0.35 出$1.1
++ fireworks_ai/accounts/fireworks/routers/glm-5p3-us-spot  [fireworks_ai/chat] 入$1.05 出$3.3
++ fireworks_ai/accounts/fireworks/routers/hy4-flash-spot  [fireworks_ai/chat] 入$0.035 出$0.1405
++ fireworks_ai/accounts/fireworks/routers/inkling-2-mini-spot  [fireworks_ai/chat] 入$0.075 出$0.25
++ fireworks_ai/accounts/fireworks/routers/kimi-k3-us-spot  [fireworks_ai/chat] 入$2.25 出$11.25
++ fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-spot  [fireworks_ai/chat] 入$1 出$5
++ fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-us-spot  [fireworks_ai/chat] 入$1.25 出$6.25
++ fireworks_ai/accounts/fireworks/routers/muse-spark-open-spot  [fireworks_ai/chat] 入$0.625 出$2.125
++ fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot  [fireworks_ai/chat] 入$0.3 出$1.2
++ fireworks_ai/accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot  [fireworks_ai/chat] 入$0.025 出$0.1
++ fireworks_ai/accounts/fireworks/routers/qwen4-max-spot  [fireworks_ai/chat] 入$0.75 出$2.25
++ nvidia_nim/thinkingmachines/inkling-2-mini  [nvidia_nim/chat] 入- 出-
+
+--- 减少模型（4）---
+- 1024-x-1024/50-steps/bedrock/amazon.nova-canvas-v1:0  [bedrock/image_generation] 入- 出- 图$0.06
+- amazon.nova-canvas-v1:0  [bedrock/image_generation] 入- 出- 图$0.06
+- fal_ai/minimax/h3-max/recast  [fal_ai/video_generation] 入- 出-
+- us.amazon.nova-canvas-v1:0  [bedrock/image_generation] 入- 出- 图$0.06
+
+--- 发生变更（12）---
+~ amazon.titan-image-generator-v2  [bedrock/image_generation] 入- 出- 图$0.008
+~ amazon.titan-image-generator-v2:0  [bedrock/image_generation] 入- 出- 图$0.008
+~ databricks/databricks-gemini-3-7-flash  [databricks/chat] 入$0.75 出$3.75
+~ databricks/glm-latest  [/] 入- 出-
+~ fal_ai/blackforestlabs/flux-3-max/image-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/blackforestlabs/flux-3-max/keyframes-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/blackforestlabs/flux-3-max/text-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/vidu/q4/image-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/vidu/q4/reference-to-video  [fal_ai/video_generation] 入- 出-
+~ together_ai/zai-org/GLM-5.3  [together_ai/chat] 入$1.26 出$3.96
+~ wandb/deepseek-ai/DeepSeek-V3.1  [wandb/chat] 入$0.5 出$1.5
+~ wandb/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B  [wandb/chat] 入$0.5 出$2.15
+
+--- 补丁变更（add-on-data.json）---
++ 新增补丁 dashscope/antdigital/ling-3.2-air  [dashscope/chat] 入$0.08333 出$0.25
+
