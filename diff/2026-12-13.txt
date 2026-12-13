@@ -1,0 +1,10 @@
+===== 2026-12-13 21:32:13 更新 =====
+新增 1 / 减少 0 / 变更 2
+
+--- 新增模型（1）---
++ resetdata/deepseek/deepseek-v4.1-flash  [resetdata/chat] 入$0.1446 出$0.5784
+
+--- 发生变更（2）---
+~ mistral/codestral-embed  [mistral/embedding] 入$0.15 出-
+~ mistral/codestral-embed-2505  [mistral/embedding] 入$0.15 出-
+
