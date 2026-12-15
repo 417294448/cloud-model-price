@@ -40,6 +40,7 @@ MODEL_NAME_RE = re.compile(r'^GLM-[A-Za-z0-9.\-]+$', re.I)
 # 模型详情页确认的上下文/模态/能力（价格由脚本实时刷新，这些人工核对过的结构信息固化）
 # ctx/maxout 为 token 数；vision 模型带 supports_vision/video_input
 MODEL_META = {
+    'glm-5.4':       {'ctx': 1000000, 'maxout': 128000, 'vis': True},
     'glm-5.3':       {'ctx': 1000000, 'maxout': 128000, 'vis': False},
     'glm-5.3-flash': {'ctx': 200000,  'maxout': 128000, 'vis': False},
     # FlashX 与 Flash 共用同一个详情页（标题即 "# GLM-5.3-Flash/FlashX"），页内规格卡片
