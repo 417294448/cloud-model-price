@@ -1,0 +1,65 @@
+===== 2026-12-18 21:31:47 更新 =====
+新增 27 / 减少 0 / 变更 28
+
+--- 新增模型（27）---
++ cohere/parse-v5.1  [cohere/ocr] 入- 出-
++ crusoe/Qwen/Qwen3.8-27B  [crusoe/chat] 入$0.25 出$2
++ crusoe/deepseek-ai/DeepSeek-V4.1-Flash  [crusoe/chat] 入$0.29 出$1.2
++ crusoe/deepseek-ai/DeepSeek-V4.1-Flash-1214  [crusoe/chat] 入$0.29 出$1.2
++ crusoe/google/gemma-4-31b-it  [crusoe/chat] 入$0.14 出$0.4
++ crusoe/nvidia/NVIDIA-Nemotron-3.5-Super-VL  [crusoe/chat] 入$0.1 出$0.4
++ crusoe/nvidia/Nemotron-3-Nano-Omni-Reasoning-30B-A3B  [crusoe/chat] 入$0.3 出$1.83
++ crusoe/nvidia/Nemotron-3.5-Lightning-30B-A3B  [crusoe/chat] 入$0.05 出$0.2
++ crusoe/zai-org/GLM-5.3  [crusoe/chat] 入$1.4 出$4.4
++ crusoe/zai-org/GLM-5.3-Flash  [crusoe/chat] 入$0.15 出$0.5
++ crusoe/zai-org/GLM-5.4  [crusoe/chat] 入$1.4 出$4.4
++ fal_ai/meta/muse-video-2/image-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/meta/muse-video-2/reference-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/meta/muse-video-2/text-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/pixelcut/expand  [fal_ai/image_generation] 入- 出- 图$0.02
++ fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex  [fireworks_ai/chat] 入$0.075 出$0.3
++ meta/muse-realtime-voice-1.0  [meta/realtime] 入- 出-
++ mistral/mistral-5-0-flash  [mistral/chat] 入$0.21 出$0.6
++ mistral/mistral-5-0-nano  [mistral/chat] 入$0.105 出$0.3
++ mistral/mistral-5-flash  [mistral/chat] 入$0.21 出$0.6
++ mistral/mistral-5-nano  [mistral/chat] 入$0.105 出$0.3
++ novita/deepseek/deepseek-v4.1-flash  [novita/chat] 入$0.3 出$1.2
++ novita/deepseek/deepseek-v4.1-flash-1214  [novita/chat] 入$0.3 出$1.2
++ novita/moonshotai/kimi-k3.1-pro  [novita/chat] 入$2 出$10
++ novita/qwen/qwen4-max  [novita/chat] 入$1.413 出$4.24
++ novita/zai-org/glm-5.4  [novita/chat] 入$1.4 出$4.4
++ together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast  [together_ai/chat] 入$0.48 出$1.92
+
+--- 发生变更（28）---
+~ azure_ai/Codestral-2501  [azure_ai/chat] 入$0.3 出$0.9
+~ azure_ai/ministral-3b  [azure_ai/chat] 入$0.04 出$0.04
+~ azure_ai/mistral-large-3  [azure_ai/chat] 入$0.5 出$1.5
+~ azure_ai/mistral-large-4-latest  [azure_ai/chat] 入$0.7 出$2.1
+~ azure_ai/mistral-large-latest  [azure_ai/chat] 入$2 出$6
+~ azure_ai/mistral-medium-2505  [azure_ai/chat] 入$0.4 出$2
+~ azure_ai/mistral-medium-3-5  [azure_ai/chat] 入$1.5 出$7.5
+~ azure_ai/mistral-nemo  [azure_ai/chat] 入$0.15 出$0.15
+~ azure_ai/mistral-small-2503  [azure_ai/chat] 入$0.1 出$0.3
+~ bedrock_mantle/us-gov-west-1/openai.gpt-5.6-luna  [bedrock_mantle/responses] 入$0.27 出$1.62
+~ bedrock_mantle/us-gov-west-1/openai.gpt-5.6-terra  [bedrock_mantle/responses] 入$2.7 出$16.2
+~ chatgpt/gpt-5.5  [chatgpt/responses] 入- 出-
+~ cohere/parse-v5.0  [cohere/ocr] 入- 出-
+~ crusoe/Qwen/Qwen3-235B-A22B-Instruct-2507  [crusoe/chat] 入$3 出$3
+~ crusoe/deepseek-ai/DeepSeek-V3-0324  [crusoe/chat] 入$1.5 出$1.5
+~ crusoe/meta-llama/Llama-3.3-70B-Instruct  [crusoe/chat] 入$0.2 出$0.2
+~ crusoe/openai/gpt-oss-120b  [crusoe/chat] 入$0.05 出$0.25
+~ databricks/databricks-glm-5-4  [databricks/chat] 入$1.4 出$4.4
+~ fal_ai/alibaba/happy-wan/prime/image-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/alibaba/happy-wan/prime/text-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/minimax/h3-max-turbo/reference-to-video  [fal_ai/video_generation] 入- 出-
+~ gemini-2.5-flash-preview-tts  [gemini/audio_speech] 入$0.5 出$10
+~ gemini/gemini-2.5-flash-preview-tts  [gemini/audio_speech] 入$0.5 出$10
+~ gemini/gemini-2.5-pro-preview-tts  [gemini/chat] 入$1 出$20
+~ gemini/gemini-3.1-flash-tts-preview  [gemini/audio_speech] 入$1 出$20
+~ gpt-6.3-astra  [openai/chat] 入$8 出$40
+~ novita/qwen/qwen-mt-plus  [novita/chat] 入$0.259 出$0.775
+~ runwayml/happywan_prime  [runwayml/video_generation] 入- 出-
+
+--- 补丁变更（add-on-data.json）---
+~ 修正补丁 dashscope/glm-5.4  [dashscope/chat] 入$1.333 出$4.667
+

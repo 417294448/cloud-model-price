@@ -7269,7 +7269,8 @@
     "output_cost_per_token": 4.666666666666667e-06,
     "supported_modalities": [
       "text",
-      "image"
+      "image",
+      "video"
     ],
     "supported_output_modalities": [
       "text"
