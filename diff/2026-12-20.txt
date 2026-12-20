@@ -1,0 +1,8 @@
+===== 2026-12-20 21:31:28 更新 =====
+新增 3 / 减少 0 / 变更 0
+
+--- 新增模型（3）---
++ bivia/bivia  [bivia/decisions] 入$0.042 出$0
++ bivia/dec-1  [bivia/decisions] 入$0.042 出$0
++ fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast  [fireworks_ai/chat] 入$0.15 出$0.5
+
