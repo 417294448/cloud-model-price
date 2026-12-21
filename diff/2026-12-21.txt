@@ -1,0 +1,10 @@
+===== 2026-12-21 21:31:57 更新 =====
+新增 2 / 减少 0 / 变更 1
+
+--- 新增模型（2）---
++ fal_ai/tbc/mischief/mischief-1/image-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/tbc/mischief/mischief-2/image-to-video  [fal_ai/video_generation] 入- 出-
+
+--- 发生变更（1）---
+~ gemini/gemini-live-duplex-1  [gemini/realtime] 入$1.5 出$7.5
+
