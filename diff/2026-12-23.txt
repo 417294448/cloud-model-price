@@ -1,0 +1,167 @@
+===== 2026-12-23 21:31:54 更新 =====
+新增 37 / 减少 0 / 变更 123
+
+--- 新增模型（37）---
++ anthropic_google_cloud/claude-opus-5-6  [anthropic_google_cloud/chat] 入$4 出$20
++ anthropic_google_cloud/claude-sonnet-5-6  [anthropic_google_cloud/chat] 入$2 出$10
++ azure/gpt-image-2.6-flare  [azure/image_generation] 入$5 出-
++ azure/gpt-image-2.6-sunburst  [azure/image_generation] 入$5 出-
++ coreweave/MiniMaxAI/MiniMax-M3  [coreweave/chat] 入$0.23 出$0.96
++ coreweave/Qwen/Qwen3.6-35B-A3B  [coreweave/chat] 入$0.1 出$0.89
++ coreweave/Qwen/Qwen3.8-27B  [coreweave/chat] 入$0.2 出$1.25
++ coreweave/Qwen/Qwen4-35B-A3B  [coreweave/chat] 入$0.06 出$0.36
++ coreweave/deepseek-ai/DeepSeek-V3.1  [coreweave/chat] 入$0.5 出$1.5
++ coreweave/deepseek-ai/DeepSeek-V4-Flash-0731  [coreweave/chat] 入$0.06 出$0.18
++ coreweave/deepseek-ai/DeepSeek-V4-Pro-0813  [coreweave/chat] 入$1.27 出$3.96
++ coreweave/deepseek-ai/DeepSeek-V4.1-Flash  [coreweave/chat] 入$0.13 出$0.59
++ coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1017  [coreweave/chat] 入$0.3 出$0.6
++ coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1214  [coreweave/chat] 入$0.15 出$0.6
++ coreweave/google/gemma-4-26B-A4B-it  [coreweave/chat] 入$0.1 出$0.3
++ coreweave/google/gemma-4-31B-it  [coreweave/chat] 入$0.1 出$0.34
++ coreweave/ibm-granite/granite-4.2-8b  [coreweave/chat] 入$0.06 出$0.15
++ coreweave/meta-llama/Llama-3.1-8B-Instruct  [coreweave/chat] 入$0.22 出$0.22
++ coreweave/meta-llama/Llama-3.3-70B-Instruct  [coreweave/chat] 入$0.71 出$0.71
++ coreweave/moonshotai/Kimi-K2.6  [coreweave/chat] 入$0.65 出$3.41
++ coreweave/moonshotai/Kimi-K2.7-Code  [coreweave/chat] 入$0.6 出$3
++ coreweave/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B  [coreweave/chat] 入$0.5 出$2.15
++ coreweave/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B  [coreweave/chat] 入$0.05 出$0.16
++ coreweave/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B  [coreweave/chat] 入$0.15 出$0.47
++ coreweave/openai/gpt-oss-120b  [coreweave/chat] 入$0.03 出$0.17
++ coreweave/openai/gpt-oss-20b  [coreweave/chat] 入$0.03 出$0.13
++ coreweave/reflection/Beam-1.0-501B-A23B  [coreweave/chat] 入$0.26 出$1
++ coreweave/zai-org/GLM-5.2  [coreweave/chat] 入$0.62 出$2.42
++ coreweave/zai-org/GLM-5.3  [coreweave/chat] 入$0.75 出$3
++ coreweave/zai-org/GLM-5.3-Flash  [coreweave/chat] 入$0.12 出$0.38
++ fal_ai/bytedance/seedance-2.6/flash/image-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/bytedance/seedance-2.6/flash/text-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/comfy-org/tatami/image-to-material  [fal_ai/image_generation] 入- 出-
++ fal_ai/ideogram/v4.6/layerize  [fal_ai/image_generation] 入- 出-
++ fal_ai/mirelo-ai/sfx2.1/video-to-video  [fal_ai/video_generation] 入- 出-
++ fal_ai/mirelo-ai/sfx2.1/video-to-video/mono  [fal_ai/video_generation] 入- 出-
++ mistral/deepseek-v4-1-flash-1214  [mistral/chat] 入$0.3 出$1.2
+
+--- 发生变更（123）---
+~ anthropic.claude-fable-5-1  [bedrock_converse/chat] 入$10 出$50
+~ anthropic.claude-fable-5-2  [bedrock_converse/chat] 入$8 出$40
+~ anthropic.claude-opus-5-6  [bedrock_converse/chat] 入$4 出$20
+~ anthropic.claude-sonnet-5-6  [bedrock_converse/chat] 入$2 出$10
+~ anthropic_google_cloud/claude-opus-latest  [/] 入- 出-
+~ anthropic_google_cloud/claude-sonnet-latest  [/] 入- 出-
+~ azure/apac/gpt-6.3-astra  [azure/chat] 入$9.6 出$48
+~ azure/eu/gpt-6.3-astra  [azure/chat] 入$9.6 出$48
+~ azure/gpt-6.3-astra  [azure/chat] 入$8 出$40
+~ azure/gpt-image-1-mini  [azure/image_generation] 入$2 出-
+~ azure/gpt-image-1.5  [azure/image_generation] 入$5 出$10
+~ azure/gpt-image-1.5-2025-12-16  [azure/image_generation] 入$5 出$10
+~ azure/gpt-image-2  [azure/image_generation] 入$5 出-
+~ azure/gpt-image-2-2026-04-21  [azure/image_generation] 入$5 出-
+~ azure/high/1024-x-1024/gpt-image-1-mini  [azure/image_generation] 入- 出-
+~ azure/high/1024-x-1536/gpt-image-1-mini  [azure/image_generation] 入- 出-
+~ azure/high/1536-x-1024/gpt-image-1-mini  [azure/image_generation] 入- 出-
+~ azure/low/1024-x-1024/gpt-image-1-mini  [azure/image_generation] 入- 出-
+~ azure/low/1024-x-1536/gpt-image-1-mini  [azure/image_generation] 入- 出-
+~ azure/low/1536-x-1024/gpt-image-1-mini  [azure/image_generation] 入- 出-
+~ azure/medium/1024-x-1024/gpt-image-1-mini  [azure/image_generation] 入- 出-
+~ azure/medium/1024-x-1536/gpt-image-1-mini  [azure/image_generation] 入- 出-
+~ azure/medium/1536-x-1024/gpt-image-1-mini  [azure/image_generation] 入- 出-
+~ azure/us/gpt-6.3-astra  [azure/chat] 入$8.8 出$44
+~ azure_ai/gpt-image-2  [azure_ai/image_generation] 入$5 出-
+~ bedrock/us-gov-east-1/anthropic.claude-sonnet-5-6  [bedrock/chat] 入$2.4 出$12
+~ bedrock/us-gov-west-1/anthropic.claude-sonnet-5-6  [bedrock/chat] 入$2.4 出$12
+~ bedrock_mantle/anthropic.claude-haiku-4-5  [bedrock_mantle/chat] 入$1.1 出$5.5
+~ databricks/databricks-gemini-3-7-flash  [databricks/chat] 入$0.75 出$3.75
+~ databricks/databricks-gemini-3-8-flash  [databricks/chat] 入$0.75 出$3.75
+~ databricks/databricks-gemma-3-12b  [databricks/chat] 入$0.15 出$0.5
+~ databricks/databricks-gpt-oss-120b  [databricks/chat] 入$0.15 出$0.6
+~ databricks/databricks-gpt-oss-20b  [databricks/chat] 入$0.07 出$0.3
+~ databricks/databricks-kimi-k3  [databricks/chat] 入$3 出$15
+~ databricks/databricks-llama-4-maverick  [databricks/chat] 入$0.5 出$1.5
+~ databricks/databricks-meta-llama-3-1-8b-instruct  [databricks/chat] 入$0.15 出$0.45
+~ databricks/databricks-meta-llama-3-3-70b-instruct  [databricks/chat] 入$0.5 出$1.5
+~ databricks/databricks-qwen3-next-80b-a3b-instruct  [databricks/chat] 入$0.15 出$1.2
+~ databricks/databricks-qwen35-122b-a10b  [databricks/chat] 入$0.22 出$2.2
+~ databricks/system.ai.claude-opus-5-6  [databricks/chat] 入$4 出$20
+~ databricks/system.ai.claude-sonnet-5-6  [databricks/chat] 入$2 出$10
+~ databricks/system.ai.gemini-helium  [databricks/chat] 入$1.5 出$7.5
+~ databricks/system.ai.kimi-k3  [databricks/chat] 入$3 出$15
+~ elevenlabs/eleven_v4_turbo  [elevenlabs/audio_speech] 入- 出-
+~ eu.anthropic.claude-opus-5-5  [bedrock_converse/chat] 入$4.4 出$22
+~ eu.anthropic.claude-sonnet-5-5  [bedrock_converse/chat] 入$2.2 出$11
+~ fal_ai/fal-ai/veo3  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3.1  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3.1/extend-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3.1/fast  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3.1/fast/extend-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3.1/fast/first-last-frame-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3.1/fast/image-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3.1/fast/reference-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3.1/first-last-frame-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3.1/image-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3.1/lite  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3.1/lite/first-last-frame-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3.1/lite/image-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3.1/reference-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3/fast  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3/fast/image-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/fal-ai/veo3/image-to-video  [fal_ai/video_generation] 入- 出-
+~ fireworks_ai/accounts/fireworks/models/qwen4-max  [fireworks_ai/chat] 入$1.5 出$4.5
+~ fireworks_ai/accounts/fireworks/models/ultramarine-1-flash  [fireworks_ai/chat] 入$0.15 出$0.5
+~ fireworks_ai/accounts/fireworks/models/ultramarine-1-flash-us  [fireworks_ai/chat] 入$0.15 出$0.5
+~ fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex  [fireworks_ai/chat] 入$0.075 出$0.6
+~ fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot  [fireworks_ai/chat] 入$0.0375 出$0.3
+~ fireworks_ai/accounts/fireworks/routers/qwen4-max-spot  [fireworks_ai/chat] 入$0.75 出$2.25
+~ gemini-nano-banana-3  [vertex_ai-language-models/image_generation] 入$1.5 出$7.5 图$0.0336
+~ gemini/gemini-nano-banana-3  [gemini/image_generation] 入$1.5 出$7.5 图$0.0336
+~ global.anthropic.claude-fable-5-1  [bedrock_converse/chat] 入$10 出$50
+~ global.anthropic.claude-fable-5-2  [bedrock_converse/chat] 入$8 出$40
+~ global.anthropic.claude-opus-5-6  [bedrock_converse/chat] 入$4 出$20
+~ global.anthropic.claude-sonnet-5-6  [bedrock_converse/chat] 入$2 出$10
+~ gpt-6-luna  [openai/chat] 入$0.1 出$0.5
+~ gpt-6.1-terra  [openai/chat] 入$1 出$5
+~ gpt-6.2-astra  [openai/chat] 入$8 出$40
+~ gpt-6.2-sol  [openai/chat] 入$2 出$10
+~ gpt-6.3-astra  [openai/chat] 入$8 出$40
+~ in.anthropic.claude-sonnet-5-6  [bedrock_converse/chat] 入$2.2 出$11
+~ jp.anthropic.claude-opus-5-5  [bedrock_converse/chat] 入$4.4 出$22
+~ qwen_ai_platform/qwen-image-2.0  [qwen_ai_platform/image_generation] 入- 出- 图$0.02867
+~ qwen_ai_platform/qwen-image-2.0-pro  [qwen_ai_platform/image_generation] 入- 出- 图$0.07168
+~ qwen_ai_platform/qwen-image-3.0  [qwen_ai_platform/image_generation] 入- 出- 图$0.02475
+~ qwen_ai_platform/qwen-image-3.0-pro  [qwen_ai_platform/image_generation] 入- 出-
+~ qwencloud/qwen-image-2.0  [qwencloud/image_generation] 入- 出- 图$0.035
+~ qwencloud/qwen-image-2.0-pro  [qwencloud/image_generation] 入- 出- 图$0.075
+~ qwencloud/qwen-image-3.0  [qwencloud/image_generation] 入- 出- 图$0.03
+~ qwencloud/qwen-image-3.0-pro  [qwencloud/image_generation] 入- 出-
+~ us-gov.anthropic.claude-sonnet-5-6  [bedrock_converse/chat] 入$2.4 出$12
+~ us.anthropic.claude-fable-5-1  [bedrock_converse/chat] 入$11 出$55
+~ us.anthropic.claude-fable-5-2  [bedrock_converse/chat] 入$8.8 出$44
+~ us.anthropic.claude-mythos-5-1  [bedrock_converse/chat] 入$11 出$55
+~ us.anthropic.claude-mythos-5-2  [bedrock_converse/chat] 入$8.8 出$44
+~ us.anthropic.claude-opus-5-6  [bedrock_converse/chat] 入$4.4 出$22
+~ us.anthropic.claude-sonnet-5-6  [bedrock_converse/chat] 入$2.2 出$11
+~ vertex_ai/gemini-nano-banana-3  [vertex_ai-language-models/image_generation] 入$1.5 出$7.5 图$0.0336
+~ wandb/MiniMaxAI/MiniMax-M3  [wandb/chat] 入$0.23 出$0.96
+~ wandb/Qwen/Qwen3.6-35B-A3B  [wandb/chat] 入$0.1 出$0.89
+~ wandb/Qwen/Qwen3.8-27B  [wandb/chat] 入$0.2 出$1.25
+~ wandb/deepseek-ai/DeepSeek-V3.1  [wandb/chat] 入$0.5 出$1.5
+~ wandb/deepseek-ai/DeepSeek-V4-Flash-0731  [wandb/chat] 入$0.06 出$0.18
+~ wandb/deepseek-ai/DeepSeek-V4-Pro-0813  [wandb/chat] 入$1.27 出$3.96
+~ wandb/deepseek-ai/DeepSeek-V4.1-Flash  [wandb/chat] 入$0.13 出$0.59
+~ wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017  [wandb/chat] 入$0.3 出$0.6
+~ wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214  [wandb/chat] 入$0.15 出$0.6
+~ wandb/google/gemma-4-26B-A4B-it  [wandb/chat] 入$0.1 出$0.3
+~ wandb/google/gemma-4-31B-it  [wandb/chat] 入$0.1 出$0.34
+~ wandb/ibm-granite/granite-4.2-8b  [wandb/chat] 入$0.06 出$0.15
+~ wandb/meta-llama/Llama-3.1-8B-Instruct  [wandb/chat] 入$0.22 出$0.22
+~ wandb/meta-llama/Llama-3.3-70B-Instruct  [wandb/chat] 入$0.71 出$0.71
+~ wandb/moonshotai/Kimi-K2.6  [wandb/chat] 入$0.65 出$3.41
+~ wandb/moonshotai/Kimi-K2.7-Code  [wandb/chat] 入$0.6 出$3
+~ wandb/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B  [wandb/chat] 入$0.5 出$2.15
+~ wandb/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B  [wandb/chat] 入$0.05 出$0.16
+~ wandb/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B  [wandb/chat] 入$0.15 出$0.47
+~ wandb/openai/gpt-oss-120b  [wandb/chat] 入$0.03 出$0.17
+~ wandb/openai/gpt-oss-20b  [wandb/chat] 入$0.03 出$0.13
+~ wandb/reflection/Beam-1.0-501B-A23B  [wandb/chat] 入$0.26 出$1
+~ wandb/zai-org/GLM-5.2  [wandb/chat] 入$0.62 出$2.42
+~ wandb/zai-org/GLM-5.3  [wandb/chat] 入$0.75 出$3
+~ wandb/zai-org/GLM-5.3-Flash  [wandb/chat] 入$0.12 出$0.38
+
