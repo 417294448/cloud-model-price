@@ -1,0 +1,291 @@
+===== 2026-12-25 21:31:39 更新 =====
+新增 146 / 减少 5 / 变更 131
+
+--- 新增模型（146）---
++ azure/eu/gpt-live-1.2  [azure/realtime] 入- 出-
++ azure/gpt-live-1.2  [azure/realtime] 入- 出-
++ empiriolabs/ernie-5-5-flash-preview  [empiriolabs/chat] 入$0.21 出$0.8475
++ empiriolabs/ernie-light-dt-1-0  [empiriolabs/chat] 入$0.8475 出$2.955
++ empiriolabs/fugu-max-v2-0  [empiriolabs/chat] 入$1 出$4.5
++ empiriolabs/muse-glimmer-1-5-30b  [empiriolabs/chat] 入$0.15 出$0.6
++ empiriolabs/unlimited-ocr-2  [empiriolabs/chat] 入$0.15 出$0.6
++ empiriolabs/unlimited-svg  [empiriolabs/chat] 入$0.3 出$1.2
++ fal_ai/minimax/h3-max/image-to-video/loop  [fal_ai/video_generation] 入- 出-
++ fal_ai/minimax/h3-max/text-to-video/loop  [fal_ai/video_generation] 入- 出-
++ fireworks_ai/accounts/fireworks/models/glm-5p4  [fireworks_ai/chat] 入$1.4 出$4.4
++ in.anthropic.claude-haiku-4-5-20251001-v1:0  [bedrock/chat] 入$1.1 出$5.5
++ oathbreaker/oathbreaker-glm-5.4  [oathbreaker/chat] 入$3 出$4
++ opencode/amazon-ergo-1.0  [opencode/chat] 入$1.1 出$3.3
++ opencode/bge-m3  [opencode/embedding] 入$0.01 出$0
++ opencode/big-pickle  [opencode/chat] 入$0 出$0
++ opencode/claude-fable-5  [opencode/chat] 入$10 出$50
++ opencode/claude-fable-5-1  [opencode/chat] 入$10 出$50
++ opencode/claude-fable-5-2  [opencode/chat] 入$8 出$40
++ opencode/claude-haiku-4-5  [opencode/chat] 入$1 出$5
++ opencode/claude-haiku-5-5  [opencode/chat] 入$0.1 出$0.5
++ opencode/claude-opus-4-5  [opencode/chat] 入$5 出$25
++ opencode/claude-opus-4-6  [opencode/chat] 入$5 出$25
++ opencode/claude-opus-4-7  [opencode/chat] 入$5 出$25
++ opencode/claude-opus-4-8  [opencode/chat] 入$5 出$25
++ opencode/claude-opus-5  [opencode/chat] 入$5 出$25
++ opencode/claude-opus-5-5  [opencode/chat] 入$4 出$20
++ opencode/claude-opus-5-6  [opencode/chat] 入$4 出$20
++ opencode/claude-sonnet-4-6  [opencode/chat] 入$3 出$15
++ opencode/claude-sonnet-5  [opencode/chat] 入$2 出$10
++ opencode/claude-sonnet-5-5  [opencode/chat] 入$2 出$10
++ opencode/claude-sonnet-5-6  [opencode/chat] 入$2 出$10
++ opencode/codestral-embed  [opencode/embedding] 入$0.15 出$0
++ opencode/cohere-embed-v5-fast  [opencode/embedding] 入$0.08 出$0
++ opencode/cohere-embed-v5-pro  [opencode/embedding] 入$0.12 出$0
++ opencode/deepseek-v4-pro  [opencode/chat] 入$1.74 出$3.48
++ opencode/deepseek-v4.1-flash  [opencode/chat] 入$0.12 出$0.48
++ opencode/deepseek-v4.1-flash-fast  [opencode/chat] 入$0.6 出$2.4
++ opencode/deepseek-v4.1-flash-free  [opencode/chat] 入$0 出$0
++ opencode/deepseek-v4.1-flash-ultra-fast  [opencode/chat] 入$1.2 出$4.8
++ opencode/flint-v1.1-free  [opencode/chat] 入$0 出$0
++ opencode/gemini-3.5-flash  [opencode/chat] 入$1.5 出$9
++ opencode/gemini-3.5-flash-lite  [opencode/chat] 入$0.3 出$2.5
++ opencode/gemini-3.6-flash  [opencode/chat] 入$0.75 出$3.75
++ opencode/gemini-3.7-flash  [opencode/chat] 入$0.75 出$3.75
++ opencode/gemini-3.8-flash  [opencode/chat] 入$0.75 出$3.75
++ opencode/gemini-3.8-flash-lite-tts  [opencode/audio_speech] 入$0.5 出$6
++ opencode/gemini-3.8-flash-tts  [opencode/audio_speech] 入$0.5 出$9
++ opencode/gemini-4-argon  [opencode/chat] 入$4 出$20
++ opencode/gemini-4-carbon  [opencode/chat] 入$4 出$20
++ opencode/gemini-4-hydrogen  [opencode/chat] 入$1.5 出$7.5
++ opencode/gemini-4-neon  [opencode/chat] 入$3 出$15
++ opencode/gemini-embedding-001  [opencode/embedding] 入$0.15 出$0
++ opencode/gemini-embedding-2  [opencode/embedding] 入$0.2 出$0
++ opencode/gemini-helium  [opencode/chat] 入$1.5 出$7.5
++ opencode/gemini-transcribe-1  [opencode/audio_transcription] 入$1.25 出$7.5
++ opencode/glm-5.3  [opencode/chat] 入$0.56 出$1.76
++ opencode/glm-5.3-fast  [opencode/chat] 入$2.8 出$8.8
++ opencode/glm-5.3-flash  [opencode/chat] 入$0.15 出$0.5
++ opencode/gpt-5  [opencode/responses] 入$1.07 出$8.5
++ opencode/gpt-5-codex  [opencode/responses] 入$1.07 出$8.5
++ opencode/gpt-5.1  [opencode/responses] 入$1.07 出$8.5
++ opencode/gpt-5.1-codex  [opencode/responses] 入$1.07 出$8.5
++ opencode/gpt-5.1-codex-max  [opencode/responses] 入$1.25 出$10
++ opencode/gpt-5.1-codex-mini  [opencode/responses] 入$0.25 出$2
++ opencode/gpt-5.2  [opencode/responses] 入$1.75 出$14
++ opencode/gpt-5.2-codex  [opencode/responses] 入$1.75 出$14
++ opencode/gpt-5.3-codex  [opencode/responses] 入$1.75 出$14
++ opencode/gpt-5.3-codex-spark  [opencode/responses] 入$1.75 出$14
++ opencode/gpt-5.4  [opencode/responses] 入$2.5 出$15
++ opencode/gpt-5.4-mini  [opencode/responses] 入$0.75 出$4.5
++ opencode/gpt-5.4-nano  [opencode/responses] 入$0.2 出$1.25
++ opencode/gpt-5.4-pro  [opencode/responses] 入$30 出$180
++ opencode/gpt-5.5  [opencode/responses] 入$5 出$30
++ opencode/gpt-5.5-pro  [opencode/responses] 入$30 出$180
++ opencode/gpt-5.6-luna  [opencode/responses] 入$0.2 出$1.2
++ opencode/gpt-5.6-sol  [opencode/responses] 入$4 出$20
++ opencode/gpt-5.6-terra  [opencode/responses] 入$2 出$12
++ opencode/gpt-6-astra  [opencode/responses] 入$10 出$50
++ opencode/gpt-6-luna  [opencode/responses] 入$0.1 出$0.5
++ opencode/gpt-6-sol  [opencode/responses] 入$2 出$10
++ opencode/gpt-6.1-sol  [opencode/responses] 入$2 出$10
++ opencode/gpt-6.2-astra  [opencode/responses] 入$8 出$40
++ opencode/gpt-6.2-sol  [opencode/responses] 入$2 出$10
++ opencode/gpt-6.3-astra  [opencode/responses] 入$8 出$40
++ opencode/gpt-transcribe  [opencode/audio_transcription] 入- 出-
++ opencode/grok-4.5  [opencode/responses] 入$2 出$6
++ opencode/grok-4.6  [opencode/responses] 入$2 出$6
++ opencode/grok-4.7  [opencode/responses] 入$2 出$6
++ opencode/grok-build-0.1  [opencode/responses] 入$1 出$2
++ opencode/grok-voice-transcribe-2.0  [opencode/audio_transcription] 入- 出-
++ opencode/grok-voice-tts-1.0  [opencode/audio_speech] 入- 出-
++ opencode/hy4  [opencode/chat] 入$0.834 出$2.501
++ opencode/hy4-flash-free  [opencode/chat] 入$0 出$0
++ opencode/iceman-free  [opencode/chat] 入$0 出$0
++ opencode/kimi-k3  [opencode/chat] 入$3 出$15
++ opencode/kimi-k3.1-pro  [opencode/chat] 入$2 出$10
++ opencode/kimi-k3.1-pro-fast  [opencode/chat] 入$4 出$20
++ opencode/kokoro-82m  [opencode/audio_speech] 入- 出-
++ opencode/mimo-v2.6-flash-free  [opencode/chat] 入$0 出$0
++ opencode/minimax-m2.5  [opencode/chat] 入$0.3 出$1.2
++ opencode/minimax-m2.7  [opencode/chat] 入$0.3 出$1.2
++ opencode/minimax-m3  [opencode/chat] 入$0.3 出$1.2
++ opencode/minimax-m3.1-flash  [opencode/chat] 入$0.15 出$0.6
++ opencode/mistral-embed  [opencode/embedding] 入$0.1 出$0
++ opencode/mistral-large-4  [opencode/chat] 入$0.68 出$2.09
++ opencode/muse-ember-1.0  [opencode/responses] 入$0.1 出$0.5
++ opencode/muse-ember-1.1  [opencode/responses] 入$0.07 出$0.35
++ opencode/muse-ember-1.1-free  [opencode/responses] 入$0 出$0
++ opencode/muse-spark-1.2  [opencode/responses] 入$1.25 出$4.25
++ opencode/muse-spark-1.3  [opencode/responses] 入$1.25 出$4.25
++ opencode/muse-wonder-1.0  [opencode/responses] 入$4 出$20
++ opencode/nemotron-3.5-lightning-free  [opencode/chat] 入$0 出$0
++ opencode/nemotron-3.5-super-vl  [opencode/chat] 入$0.15 出$0.5
++ opencode/nemotron-3.5-super-vl-free  [opencode/chat] 入$0 出$0
++ opencode/qwen3-embedding-8b  [opencode/embedding] 入$0.01 出$0
++ opencode/qwen3.5-plus  [opencode/chat] 入$0.2 出$1.2
++ opencode/qwen3.6-plus  [opencode/chat] 入$0.5 出$3
++ opencode/qwen3.8-flash  [opencode/chat] 入$0.15 出$0.47
++ opencode/qwen3.8-max  [opencode/chat] 入$2 出$6
++ opencode/qwen3.8-omni-flash  [opencode/chat] 入$0.113 出$0.382
++ opencode/sonic-3  [opencode/audio_speech] 入- 出-
++ opencode/text-embedding-3-large  [opencode/embedding] 入$0.13 出$0
++ opencode/text-embedding-3-small  [opencode/embedding] 入$0.02 出$0
++ opencode/voxtral-mini-transcribe-3  [opencode/audio_transcription] 入- 出-
++ opencode/voxtral-small-transcribe-3  [opencode/audio_transcription] 入- 出-
++ opencode/voxtral-tts-3  [opencode/audio_speech] 入- 出-
++ opencode/voyage-4  [opencode/embedding] 入$0.06 出$0
++ opencode/voyage-code-4  [opencode/embedding] 入$0.12 出$0
++ opencode/whisper-large-v3  [opencode/audio_transcription] 入- 出-
++ opencode/whisper-large-v3-turbo  [opencode/audio_transcription] 入- 出-
++ opencode_go/beam-contributor  [opencode_go/chat] 入$0 出$0
++ opencode_go/deepseek-v4.1-flash-fast  [opencode_go/chat] 入$0.6 出$2.4
++ opencode_go/gemini-decision-1  [opencode_go/decisions] 入$0.1 出$0
++ opencode_go/gemini-decision-2  [opencode_go/decisions] 入$0.1 出$0
++ opencode_go/gemini-embedding-2  [opencode_go/embedding] 入$0.2 出$0
++ opencode_go/glm-5.3-fast  [opencode_go/chat] 入$2.8 出$8.8
++ opencode_go/gpt-6-luna-decision  [opencode_go/decisions] 入$0.1 出$0
++ opencode_go/iceman-contributor-free  [opencode_go/chat] 入$0 出$0
++ opencode_go/jev-1.14  [opencode_go/decisions] 入$0.042 出$0
++ opencode_go/jev-1.16  [opencode_go/decisions] 入$0.021 出$0
++ opencode_go/kimi-k3.1-pro-fast  [opencode_go/chat] 入$4 出$20
++ opencode_go/kimi-k3.2-flash  [opencode_go/chat] 入$0.3 出$1.2
++ opencode_go/muse-ember-1.1  [opencode_go/responses] 入$0.07 出$0.35
++ opencode_go/qwen3-embedding-8b  [opencode_go/embedding] 入$0.01 出$0
++ opencode_go/text-embedding-3-small  [opencode_go/embedding] 入$0.02 出$0
+
+--- 减少模型（5）---
+- empiriolabs/step-5-preview  [empiriolabs/chat] 入$1 出$2.7
+- fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1017-us  [fireworks_ai/chat] 入$0.45 出$1.8
+- mistral/deepseek-v4-1-flash-1214  [mistral/chat] 入$0.3 出$1.2
+- opencode_go/muse-spark-1.2-contributor  [opencode_go/responses] 入$0.1 出$0.2
+- opencode_go/muse-spark-1.3-contributor  [opencode_go/responses] 入$0.1 出$0.2
+
+--- 发生变更（131）---
+~ azure/gpt-5.6-luna  [azure/chat] 入$0.2 出$1.2
+~ azure/gpt-5.6-luna-2026-07-09  [azure/chat] 入$0.2 出$1.2
+~ azure_ai/gpt-5.6-luna  [azure_ai/chat] 入$0.2 出$1.2
+~ azure_ai/gpt-5.6-luna-2026-07-09  [azure_ai/chat] 入$0.2 出$1.2
+~ ca.anthropic.claude-haiku-5-5  [bedrock_converse/chat] 入$0.11 出$0.55
+~ databricks/databricks-deepseek-v4-1-flash-1017  [databricks/chat] 入$0.3 出$1.2
+~ databricks/databricks-deepseek-v4-1-flash-1017-fast  [databricks/chat] 入$0.6 出$2.4
+~ empiriolabs/deepseek-v4-1-flash-1017  [empiriolabs/chat] 入$0.2 出$0.8
+~ empiriolabs/perplexity-advanced-deep-research  [empiriolabs/chat] 入$3 出$12
+~ empiriolabs/perplexity-deep-research  [empiriolabs/chat] 入$3 出$12
+~ fal_ai/luma/agent/ray/v3.2/text-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/minimax/h3-max-turbo/extend-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/minimax/h3-max-turbo/image-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/minimax/h3-max-turbo/reference-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/minimax/h3-max-turbo/text-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/minimax/h3-max/camera-controls  [fal_ai/video_generation] 入- 出-
+~ fal_ai/minimax/h3-max/extend-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/minimax/h3-max/image-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/minimax/h3-max/insert-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/minimax/h3-max/reference-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/minimax/h3-max/text-to-video  [fal_ai/video_generation] 入- 出-
+~ fal_ai/pixelcut/looping-video  [fal_ai/video_generation] 入- 出-
+~ fallback_generalizations  [/] 入- 出-
+~ fireworks_ai/accounts/fireworks/routers/rune  [fireworks_ai/decisions] 入$0.042 出$0
+~ gemini-3-pro-image  [vertex_ai-language-models/image_generation] 入$2 出$12 图$0.134
+~ gemini-3-pro-image-preview  [vertex_ai-language-models/image_generation] 入$2 出$12 图$0.134
+~ gemini-3.1-flash-image  [vertex_ai-language-models/image_generation] 入$0.5 出$3 图$0.0672
+~ gemini-3.1-flash-image-preview  [vertex_ai-language-models/image_generation] 入$0.5 出$3 图$0.0672
+~ gemini-3.1-flash-lite-image  [vertex_ai-language-models/image_generation] 入$0.25 出$1.5 图$0.0336
+~ gemini-nano-banana-2.1  [vertex_ai-language-models/image_generation] 入$1.5 出$7.5 图$0.0336
+~ gemini-nano-banana-3  [vertex_ai-language-models/image_generation] 入$1.5 出$7.5 图$0.0336
+~ gemini/gemini-3-pro-image  [gemini/image_generation] 入$2 出$12 图$0.134
+~ gemini/gemini-3-pro-image-preview  [gemini/image_generation] 入$2 出$12 图$0.134
+~ gemini/gemini-3.1-flash-image  [gemini/image_generation] 入$0.5 出$3 图$0.045
+~ gemini/gemini-3.1-flash-image-preview  [gemini/image_generation] 入$0.5 出$3 图$0.045
+~ gemini/gemini-3.1-flash-lite-image  [gemini/image_generation] 入$0.25 出$1.5 图$0.0336
+~ gemini/gemini-nano-banana-2.1  [gemini/image_generation] 入$1.5 出$7.5 图$0.0336
+~ gemini/gemini-nano-banana-3  [gemini/image_generation] 入$1.5 出$7.5 图$0.0336
+~ gemini/nano-banana-pro-preview  [gemini/image_generation] 入$2 出$12 图$0.134
+~ in.anthropic.claude-opus-5  [bedrock_converse/chat] 入$5.5 出$27.5
+~ in.anthropic.claude-sonnet-5  [bedrock_converse/chat] 入$2.2 出$11
+~ in.anthropic.claude-sonnet-5-6  [bedrock/chat] 入$2.2 出$11
+~ inferenceapis/deepseek-ai/DeepSeek-V4-Pro  [inferenceapis/chat] 入$1.7 出$3.4
+~ inferenceapis/deepseek-ai/DeepSeek-V4-Pro-0813  [inferenceapis/chat] 入$1.7 出$3.4
+~ inferenceapis/deepseek-ai/DeepSeek-V4.1-Flash  [inferenceapis/chat] 入$0.13 出$0.39
+~ inferenceapis/deepseek-flash  [inferenceapis/chat] 入$0.13 出$0.39
+~ inferenceapis/deepseek-v4-pro  [inferenceapis/chat] 入$1.7 出$3.4
+~ inferenceapis/deepseek-v4.1-flash  [inferenceapis/chat] 入$0.13 出$0.39
+~ inferenceapis/glm-5.3  [inferenceapis/chat] 入$1.64 出$5.15
+~ inferenceapis/gpt-oss-120b  [inferenceapis/chat] 入$0.05 出$0.22
+~ inferenceapis/openai/gpt-oss-120b  [inferenceapis/chat] 入$0.05 出$0.22
+~ inferenceapis/zai-org/GLM-5.3  [inferenceapis/chat] 入$1.64 出$5.15
+~ mistral/codestral-2508  [mistral/chat] 入$0.3 出$0.9
+~ mistral/codestral-latest  [mistral/chat] 入$0.3 出$0.9
+~ mistral/ministral-3b-2512  [mistral/chat] 入$0.1 出$0.1
+~ mistral/ministral-3b-latest  [mistral/chat] 入$0.1 出$0.1
+~ mistral/mistral-code-fim-latest  [mistral/chat] 入$0.3 出$0.9
+~ mistral/mistral-code-latest  [mistral/chat] 入$0.3 出$0.9
+~ mistral/mistral-large-4  [mistral/chat] 入$0.7 出$2.1
+~ mistral/mistral-large-4-0  [mistral/chat] 入$0.7 出$2.1
+~ mistral/mistral-large-latest  [mistral/chat] 入$0.7 出$2.1
+~ nebius/MiniMaxAI/MiniMax-M2.5  [nebius/chat] 入$0.3 出$1.2
+~ nebius/MiniMaxAI/MiniMax-M3  [nebius/chat] 入$0.3 出$1.2
+~ nebius/NousResearch/Hermes-4-405B  [nebius/chat] 入$1 出$3
+~ nebius/NousResearch/Hermes-4-70B  [nebius/chat] 入$0.13 出$0.4
+~ nebius/Qwen/QwQ-32B  [nebius/chat] 入$0.15 出$0.45
+~ nebius/Qwen/Qwen2.5-72B-Instruct  [nebius/chat] 入$0.13 出$0.4
+~ nebius/Qwen/Qwen2.5-VL-72B-Instruct  [nebius/chat] 入$0.25 出$0.75
+~ nebius/Qwen/Qwen3-14B  [nebius/chat] 入$0.08 出$0.24
+~ nebius/Qwen/Qwen3-30B-A3B  [nebius/chat] 入$0.1 出$0.3
+~ nebius/Qwen/Qwen3-30B-A3B-Instruct-2507  [nebius/chat] 入$0.1 出$0.3
+~ nebius/Qwen/Qwen3-32B  [nebius/chat] 入$0.1 出$0.3
+~ nebius/Qwen/Qwen3-Next-80B-A3B-Thinking  [nebius/chat] 入$0.15 出$1.2
+~ nebius/Qwen/Qwen3.8-27B  [nebius/chat] 入$0.45 出$3
+~ nebius/deepseek-ai/DeepSeek-V3  [nebius/chat] 入$0.5 出$1.5
+~ nebius/deepseek-ai/DeepSeek-V4-Flash  [nebius/chat] 入$0.14 出$0.28
+~ nebius/deepseek-ai/DeepSeek-V4-Pro-0813  [nebius/chat] 入$1.32 出$3.96
+~ nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017  [nebius/chat] 入$0.3 出$1.2
+~ nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast  [nebius/chat] 入$0.6 出$2.4
+~ nebius/google/gemma-3-27b-it  [nebius/chat] 入$0.1 出$0.3
+~ nebius/meta-llama/Llama-3.3-70B-Instruct  [nebius/chat] 入$0.13 出$0.4
+~ nebius/meta-models/muse-spark-open  [nebius/chat] 入$1.25 出$4.25
+~ nebius/moonshotai/Kimi-K3  [nebius/chat] 入$3 出$15
+~ nebius/moonshotai/Kimi-K3.1-Pro  [nebius/chat] 入$2 出$10
+~ nebius/nvidia/Cosmos3-Super-Reasoner  [nebius/chat] 入$0.1 出$0.3
+~ nebius/nvidia/Llama-3_1-Nemotron-Ultra-253B-v1  [nebius/chat] 入$0.6 出$1.8
+~ nebius/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B  [nebius/chat] 入$0.06 出$0.24
+~ nebius/nvidia/Nemotron-3-Nano-Omni  [nebius/chat] 入$0.06 出$0.24
+~ nebius/nvidia/Nemotron-3-Ultra-550b-a55b  [nebius/chat] 入$1 出$3
+~ nebius/nvidia/Nemotron-3.5-Super-VL  [nebius/chat] 入$0.3 出$0.9
+~ nebius/nvidia/Nemotron-3_5-Lightning  [nebius/chat] 入$0.06 出$0.24
+~ nebius/nvidia/nemotron-3-super-120b-a12b  [nebius/chat] 入$0.3 出$0.9
+~ nebius/openai/gpt-oss-120b  [nebius/chat] 入$0.15 出$0.6
+~ nebius/reflection/beam  [nebius/chat] 入$0.25 出$1
+~ nebius/thinkingmachines/Inkling-2-Small  [nebius/chat] 入$0.3 出$1
+~ nebius/zai-org/GLM-5.2  [nebius/chat] 入$1.4 出$4.4
+~ nebius/zai-org/GLM-5.3  [nebius/chat] 入$1.4 出$4.4
+~ nebius/zai-org/GLM-5.3-Flash  [nebius/chat] 入$0.15 出$0.5
+~ nebius/zai-org/GLM-5.4  [nebius/chat] 入$1.4 出$4.4
+~ opencode_go/claude-haiku-5-5  [opencode_go/chat] 入$0.1 出$0.5
+~ opencode_go/deepseek-v4-pro  [opencode_go/chat] 入$1.32 出$3.96
+~ opencode_go/deepseek-v4.1-flash  [opencode_go/chat] 入$0.3 出$1.2
+~ opencode_go/gemini-4-argon  [opencode_go/chat] 入$4 出$20
+~ opencode_go/glm-5.3  [opencode_go/chat] 入$1.4 出$4.4
+~ opencode_go/glm-5.3-flash  [opencode_go/chat] 入$0.15 出$0.5
+~ opencode_go/glm-5.4  [opencode_go/chat] 入$1.4 出$4.4
+~ opencode_go/gpt-5.6-luna  [opencode_go/responses] 入$0.2 出$1.2
+~ opencode_go/gpt-6-luna  [opencode_go/responses] 入$0.1 出$0.5
+~ opencode_go/grok-4.7  [opencode_go/responses] 入$2 出$6
+~ opencode_go/hy4  [opencode_go/chat] 入$0.834 出$2.501
+~ opencode_go/hy4-flash  [opencode_go/chat] 入$0.07 出$0.281
+~ opencode_go/kimi-k3  [opencode_go/chat] 入$3 出$15
+~ opencode_go/kimi-k3.1-pro  [opencode_go/chat] 入$2 出$10
+~ opencode_go/longcat-2.5  [opencode_go/chat] 入$0.3 出$1.2
+~ opencode_go/mimo-v2.6-flash  [opencode_go/chat] 入$0.14 出$0.28
+~ opencode_go/mimo-v2.6-pro  [opencode_go/chat] 入$0.435 出$0.87
+~ opencode_go/minimax-m3  [opencode_go/chat] 入$0.3 出$1.2
+~ opencode_go/minimax-m3.1-flash  [opencode_go/chat] 入$0.15 出$0.6
+~ opencode_go/minimax-m4  [opencode_go/chat] 入$0.8 出$3.1
+~ opencode_go/qwen3.7-plus  [opencode_go/chat] 入$0.4 出$1.6
+~ opencode_go/qwen3.8-flash  [opencode_go/chat] 入$0.15 出$0.47
+~ opencode_go/qwen3.8-max  [opencode_go/chat] 入$2 出$6
+~ opencode_go/qwen4-max  [opencode_go/chat] 入$1.5 出$4.5
+~ opencode_go/step-5  [opencode_go/chat] 入$1 出$2.7
+~ vertex_ai/gemini-3-pro-image  [vertex_ai-language-models/image_generation] 入$2 出$12 图$0.134
+~ vertex_ai/gemini-3-pro-image-preview  [vertex_ai-language-models/image_generation] 入$2 出$12 图$0.134
+~ vertex_ai/gemini-3.1-flash-image  [vertex_ai-language-models/image_generation] 入$0.5 出$3 图$0.0672
+~ vertex_ai/gemini-3.1-flash-image-preview  [vertex_ai-language-models/image_generation] 入$0.5 出$3 图$0.0672
+~ vertex_ai/gemini-3.1-flash-lite-image  [vertex_ai-language-models/image_generation] 入$0.25 出$1.5 图$0.0336
+~ vertex_ai/gemini-nano-banana-2.1  [vertex_ai-language-models/image_generation] 入$1.5 出$7.5 图$0.0336
+~ vertex_ai/gemini-nano-banana-3  [vertex_ai-language-models/image_generation] 入$1.5 出$7.5 图$0.0336
+
