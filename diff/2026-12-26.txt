@@ -1,0 +1,75 @@
+===== 2026-12-26 21:32:05 更新 =====
+新增 2 / 减少 0 / 变更 66
+
+--- 新增模型（2）---
++ fireworks_ai/accounts/fireworks/models/hy4p1-flash  [fireworks_ai/chat] 入$0.07 出$0.281
++ huawei_maas/deepseek-v4.1-flash-1214  [huawei_maas/chat] 入$0.3 出$1.2
+
+--- 发生变更（66）---
+~ aiand/deepseek-ai/deepseek-v4.1-flash-1017  [aiand/chat] 入$0.3 出$0.6
+~ baseten/deepseek-ai/DeepSeek-V4.1-Flash  [baseten/chat] 入$0.3 出$1.2
+~ baseten/deepseek-ai/DeepSeek-V4.1-Flash-1017  [baseten/chat] 入$0.3 出$1.2
+~ baseten/deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast  [baseten/chat] 入$0.6 出$2.4
+~ baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214  [baseten/chat] 入$0.25 出$1
+~ baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast  [baseten/chat] 入$0.5 出$2
+~ baseten/deepseek-ai/DeepSeek-V4.1-Flash-Fast  [baseten/chat] 入$0.6 出$2.4
+~ bedrock_mantle/openai.gpt-daybreak-blue-5.6-sol  [bedrock_mantle/responses] 入$5.5 出$33
+~ clf_ai_gateway/deepseek-v4.1-flash  [clf_ai_gateway/chat] 入$0.12 出$0.48
+~ deepinfra/deepseek-ai/DeepSeek-V4.1-Flash  [deepinfra/chat] 入$0.14 出$0.42
+~ deepinfra/deepseek-ai/DeepSeek-V4.1-Flash-1017  [deepinfra/chat] 入$0.14 出$0.42
+~ empiriolabs/deepseek-v4-1-flash-1017  [empiriolabs/chat] 入$0.2 出$0.8
+~ fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1017  [fireworks_ai/chat] 入$0.3 出$1.2
+~ fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex  [fireworks_ai/chat] 入$0.15 出$0.6
+~ fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot  [fireworks_ai/chat] 入$0.15 出$0.6
+~ fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast  [fireworks_ai/chat] 入$1.2 出$4.8
+~ fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us  [fireworks_ai/chat] 入$0.45 出$1.8
+~ fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-spot  [fireworks_ai/chat] 入$0.15 出$0.6
+~ fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-us  [fireworks_ai/chat] 入$0.45 出$1.8
+~ fireworks_ai/deepseek-v4p1-flash-us  [fireworks_ai/chat] 入$0.45 出$1.8
+~ gemini/gemini-omni-1.1-flash  [gemini/chat] 入$1.5 出$9
+~ gemini/gemini-omni-1.2-flash  [gemini/chat] 入$1.5 出$9
+~ gemini/gemini-omni-flash-preview  [gemini/chat] 入$1.5 出$9
+~ gemini/lyria-3-clip-preview  [gemini/chat] 入$0 出$0 图$0.04
+~ gemini/lyria-3-pro-preview  [gemini/chat] 入$0 出$0 图$0.08
+~ gemini/lyria-3.5  [gemini/chat] 入$0 出$0 图$0.08
+~ gemini/lyria-4  [gemini/chat] 入$0 出$0 图$0.1
+~ global.openai.gpt-daybreak-blue-5.6-sol  [bedrock_converse/chat] 入$5 出$30
+~ lyceum/deepseek/deepseek-v4.1-flash  [lyceum/chat] 入$0.33 出$1.3
+~ lyceum/deepseek/deepseek-v4.1-flash-1017  [lyceum/chat] 入$0.33 出$1.3
+~ mistral/deepseek-v4-1-flash-1017  [mistral/chat] 入$0.3 出$1.2
+~ nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017  [nebius/chat] 入$0.3 出$1.2
+~ nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast  [nebius/chat] 入$0.6 出$2.4
+~ opencode_go/deepseek-v4.1-flash  [opencode_go/chat] 入$0.3 出$1.2
+~ opencode_go/glm-5.3  [opencode_go/chat] 入$1.4 出$4.4
+~ opencode_go/glm-5.4  [opencode_go/chat] 入$1.4 出$4.4
+~ opencode_go/hy4  [opencode_go/chat] 入$0.834 出$2.501
+~ opencode_go/hy4-flash  [opencode_go/chat] 入$0.07 出$0.281
+~ opencode_go/kimi-k3  [opencode_go/chat] 入$3 出$15
+~ opencode_go/kimi-k3.1-pro  [opencode_go/chat] 入$2 出$10
+~ prism/deepseek-v4.1-flash  [prism/chat] 入$0.17 出$0.63
+~ refuseless/deepseek-v4.1-flash-abliterated  [refuseless/chat] 入$0.14 出$0.5
+~ refuseless/deepseek-v4.1-flash-fast  [refuseless/chat] 入$0.05 出$0.15
+~ sail/deepseek-ai/DeepSeek-V4.1-Flash  [sail/chat] 入$0.09 出$0.3
+~ sarvam/deepseekv4.1-flash-1017  [sarvam/chat] 入$0.1489 出$0.5851
+~ sarvam/deepseekv4.1-flash-1017-interactive  [sarvam/chat] 入$0.266 出$1.117
+~ soniox/stt-rt-preview  [soniox/audio_transcription] 入$4 出-
+~ soniox/stt-rt-preview-v2  [soniox/audio_transcription] 入$4 出-
+~ soniox/stt-rt-v3  [soniox/audio_transcription] 入$4 出-
+~ soniox/stt-rt-v3-preview  [soniox/audio_transcription] 入$4 出-
+~ soniox/stt-rt-v4  [soniox/audio_transcription] 入$4 出-
+~ soniox/stt-rt-v5  [soniox/audio_transcription] 入$4 出-
+~ soniox/stt-rt-v6  [soniox/audio_transcription] 入$4 出-
+~ streamlake/deepseek-v4.1-flash-1017  [streamlake/chat] 入$0.3 出$1.2
+~ streamlake/deepseek-v4.1-flash-260910  [streamlake/chat] 入$0.3 出$1.2
+~ together_ai/deepseek-ai/DeepSeek-V4.1-Flash  [together_ai/chat] 入$0.3 出$1.2
+~ together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017  [together_ai/chat] 入$0.3 出$1.2
+~ together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast  [together_ai/chat] 入$0.6 出$2.4
+~ together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot  [together_ai/chat] 入$0.2 出$0.8
+~ together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214  [together_ai/chat] 入$0.24 出$0.96
+~ together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast  [together_ai/chat] 入$0.48 出$1.92
+~ together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot  [together_ai/chat] 入$0.06 出$0.24
+~ us.openai.gpt-daybreak-blue-5.6-sol  [bedrock_converse/chat] 入$5.5 出$33
+~ vertex_ai/deepseek-ai/deepseek-v4.1-flash-1017-maas  [vertex_ai-deepseek_models/chat] 入$0.3 出$1.2
+~ vertex_ai/deepseek-ai/deepseek-v4.1-flash-maas  [vertex_ai-deepseek_models/chat] 入$0.3 出$1.2
+~ zerogpu/deepseek-v4.1-flash  [zerogpu/chat] 入$0.3 出$1.2
+
