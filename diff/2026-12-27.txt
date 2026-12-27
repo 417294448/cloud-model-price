@@ -1,0 +1,26 @@
+===== 2026-12-27 21:32:13 更新 =====
+新增 1 / 减少 0 / 变更 18
+
+--- 新增模型（1）---
++ lyceum/z-ai/glm-5.4  [lyceum/chat] 入$1.4 出$4.4
+
+--- 发生变更（18）---
+~ empiriolabs/glm-5-2  [empiriolabs/chat] 入$1.4 出$4.4
+~ empiriolabs/glm-5-3-flash  [empiriolabs/chat] 入$0.075 出$0.25
+~ empiriolabs/kimi-k2-7-code  [empiriolabs/chat] 入$0.95 出$4
+~ empiriolabs/muse-spark-1-1  [empiriolabs/chat] 入$1.25 出$4.25
+~ empiriolabs/muse-spark-1-2  [empiriolabs/chat] 入$1.25 出$4.25
+~ empiriolabs/muse-spark-1-3  [empiriolabs/chat] 入$1.25 出$4.25
+~ mistral/glm-5-latest  [mistral/chat] 入$1.4 出$4.4
+~ oathbreaker/oathbreaker-deepseek-v4.1-flash  [oathbreaker/chat] 入$0.4 出$1.2
+~ oathbreaker/oathbreaker-deepseek-v4.1-flash-1214  [oathbreaker/chat] 入$0.4 出$1.2
+~ oathbreaker/oathbreaker-deepseek-v4.1-flash-fast  [oathbreaker/chat] 入$0.5 出$1.5
+~ oci/xai.grok-3  [oci/chat] 入$3 出$15
+~ oci/xai.grok-3-fast  [oci/chat] 入$5 出$25
+~ oci/xai.grok-3-mini  [oci/chat] 入$0.3 出$0.5
+~ oci/xai.grok-3-mini-fast  [oci/chat] 入$0.6 出$4
+~ oci/xai.grok-4  [oci/chat] 入$3 出$15
+~ oci/xai.grok-4-fast  [oci/chat] 入$5 出$25
+~ oci/xai.grok-4.1-fast  [oci/chat] 入$5 出$25
+~ oci/xai.grok-code-fast-1  [oci/chat] 入$5 出$25
+
