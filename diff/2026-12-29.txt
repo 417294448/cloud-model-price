@@ -1,0 +1,98 @@
+===== 2026-12-29 21:31:29 更新 =====
+新增 7 / 减少 0 / 变更 81
+
+--- 新增模型（7）---
++ databricks/system.ai.claude-fable-5-1-pre-efs-zdr  [databricks/chat] 入$10 出$50
++ databricks/system.ai.claude-fable-5-2-pre-efs-zdr  [databricks/chat] 入$8 出$40
++ fal_ai/krea/v2/large/image-to-image  [fal_ai/image_generation] 入- 出- 图$0.06
++ fal_ai/krea/v2/medium/image-to-image  [fal_ai/image_generation] 入- 出- 图$0.03
++ fal_ai/krea/v2/medium/turbo/image-to-image  [fal_ai/image_generation] 入- 出- 图$0.015
++ gradium/stt-translate  [gradium/audio_transcription] 入- 出-
++ wandb/thinkingmachines/Inkling-2-Small  [wandb/chat] 入$0.3 出$1
+
+--- 发生变更（81）---
+~ azure/apac/gpt-6.1-terra  [azure/chat] 入$1.2 出$6
+~ azure/eu/gpt-5.4-pro  [azure/responses] 入$33 出$198
+~ azure/eu/gpt-6.1-terra  [azure/chat] 入$1.2 出$6
+~ azure/us/gpt-5.4-pro  [azure/responses] 入$33 出$198
+~ azure/us/gpt-6.1-terra  [azure/chat] 入$1.1 出$5.5
+~ bedrock/us-gov-east-1/moonshotai.kimi-k3  [bedrock_converse/chat] 入$3.96 出$19.8
+~ bedrock/us-gov-west-1/moonshotai.kimi-k3  [bedrock_converse/chat] 入$3.96 出$19.8
+~ fal_ai/blackforestlabs/flux-3/edit-image  [fal_ai/image_generation] 入- 出- 图$0.048
+~ fal_ai/blackforestlabs/flux-3/text-to-image  [fal_ai/image_generation] 入- 出- 图$0.048
+~ global.moonshotai.kimi-k3  [bedrock_converse/chat] 入$3 出$15
+~ global.moonshotai.kimi-k3.1  [bedrock_converse/chat] 入$4 出$20
+~ global.openai.gpt-5.4  [bedrock_converse/chat] 入$2.5 出$15
+~ global.openai.gpt-5.5  [bedrock_converse/chat] 入$5 出$30
+~ global.openai.gpt-5.6-cyber  [bedrock_converse/chat] 入$12.5 出$75
+~ global.openai.gpt-5.6-luna  [bedrock_converse/chat] 入$0.2 出$1.2
+~ global.openai.gpt-5.6-sol  [bedrock_converse/chat] 入$5 出$30
+~ global.openai.gpt-5.6-terra  [bedrock_converse/chat] 入$2 出$12
+~ global.openai.gpt-6-astra  [bedrock_converse/chat] 入$10 出$50
+~ global.openai.gpt-6-cyber  [bedrock_converse/chat] 入$20 出$100
+~ global.openai.gpt-6-luna  [bedrock_converse/chat] 入$0.1 出$0.5
+~ global.openai.gpt-6-sol  [bedrock_converse/chat] 入$2 出$10
+~ global.openai.gpt-6.1-sol  [bedrock_converse/chat] 入$2 出$10
+~ global.openai.gpt-6.1-terra  [bedrock_converse/chat] 入$1 出$5
+~ global.openai.gpt-6.2-astra  [bedrock_converse/chat] 入$8 出$40
+~ global.openai.gpt-6.2-cyber  [bedrock_converse/chat] 入$40 出$200
+~ global.openai.gpt-6.2-sol  [bedrock_converse/chat] 入$2 出$10
+~ global.openai.gpt-6.3-astra  [bedrock_converse/chat] 入$8 出$40
+~ global.openai.gpt-daybreak-blue-5.6-sol  [bedrock_converse/chat] 入$5 出$30
+~ global.openai.gpt-daybreak-blue-6-luna  [bedrock_converse/chat] 入$0.1 出$0.5
+~ global.openai.gpt-daybreak-blue-6-sol  [bedrock_converse/chat] 入$2 出$10
+~ global.xai.grok-4.6  [bedrock_converse/chat] 入$2 出$6
+~ global.xai.grok-4.7  [bedrock_converse/chat] 入$2 出$6
+~ gpt-4o-mini-realtime-preview-2024-12-17  [openai/realtime] 入$0.6 出$2.4
+~ gpt-5.6  [openai/chat] 入$5 出$30
+~ gpt-audio  [openai/chat] 入$2.5 出$10
+~ gpt-audio-2025-08-28  [openai/chat] 入$2.5 出$10
+~ gpt-audio-mini  [openai/chat] 入$0.6 出$2.4
+~ gpt-audio-mini-2025-12-15  [openai/chat] 入$0.6 出$2.4
+~ gradium/default  [gradium/audio_speech] 入- 出-
+~ in.moonshotai.kimi-k3  [bedrock_converse/chat] 入$3.3 出$16.5
+~ in.moonshotai.kimi-k3.1  [bedrock_converse/chat] 入$4.4 出$22
+~ in.openai.gpt-5.6-luna  [bedrock/responses] 入$0.22 出$1.32
+~ in.openai.gpt-5.6-terra  [bedrock/responses] 入$2.2 出$13.2
+~ moonshotai.kimi-k3  [bedrock_converse/chat] 入$3.3 出$16.5
+~ moonshotai.kimi-k3.1  [bedrock_converse/chat] 入$4.4 出$22
+~ openai.gpt-6-luna  [bedrock_converse/chat] 入$0.1 出$0.5
+~ openai.gpt-6-sol  [bedrock_converse/chat] 入$2 出$10
+~ openai.gpt-6.2-astra  [bedrock_converse/chat] 入$8 出$40
+~ openai.gpt-6.2-sol  [bedrock_converse/chat] 入$2 出$10
+~ opencode/mistral-large-4  [opencode/chat] 入$0.68 出$2.09
+~ us-gov.openai.gpt-5.4  [bedrock_converse/chat] 入$3.375 出$20.25
+~ us-gov.openai.gpt-5.6-cyber  [bedrock_converse/chat] 入$16.88 出$101.2
+~ us-gov.openai.gpt-5.6-luna  [bedrock_converse/chat] 入$0.27 出$1.62
+~ us-gov.openai.gpt-5.6-terra  [bedrock_converse/chat] 入$2.7 出$16.2
+~ us-gov.xai.grok-4.6  [bedrock_converse/chat] 入$2.64 出$7.92
+~ us-gov.xai.grok-4.7  [bedrock_converse/chat] 入$2.64 出$7.92
+~ us.moonshotai.kimi-k3  [bedrock_converse/chat] 入$3.3 出$16.5
+~ us.moonshotai.kimi-k3.1  [bedrock_converse/chat] 入$4.4 出$22
+~ us.openai.gpt-5.4  [bedrock_converse/chat] 入$2.75 出$16.5
+~ us.openai.gpt-5.5  [bedrock_converse/chat] 入$5.5 出$33
+~ us.openai.gpt-5.6-cyber  [bedrock_converse/chat] 入$13.75 出$82.5
+~ us.openai.gpt-5.6-luna  [bedrock_converse/chat] 入$0.22 出$1.32
+~ us.openai.gpt-5.6-sol  [bedrock_converse/chat] 入$5.5 出$33
+~ us.openai.gpt-5.6-terra  [bedrock_converse/chat] 入$2.2 出$13.2
+~ us.openai.gpt-6-astra  [bedrock_converse/chat] 入$11 出$55
+~ us.openai.gpt-6-cyber  [bedrock_converse/chat] 入$22 出$110
+~ us.openai.gpt-6-luna  [bedrock_converse/chat] 入$0.11 出$0.55
+~ us.openai.gpt-6-sol  [bedrock_converse/chat] 入$2.2 出$11
+~ us.openai.gpt-6.1-sol  [bedrock_converse/chat] 入$2.2 出$11
+~ us.openai.gpt-6.1-terra  [bedrock_converse/chat] 入$1.1 出$5.5
+~ us.openai.gpt-6.2-astra  [bedrock_converse/chat] 入$8.8 出$44
+~ us.openai.gpt-6.2-cyber  [bedrock_converse/chat] 入$44 出$220
+~ us.openai.gpt-6.2-sol  [bedrock_converse/chat] 入$2.2 出$11
+~ us.openai.gpt-6.3-astra  [bedrock_converse/chat] 入$8.8 出$44
+~ us.openai.gpt-daybreak-blue-5.6-sol  [bedrock_converse/chat] 入$5.5 出$33
+~ us.openai.gpt-daybreak-blue-6-luna  [bedrock_converse/chat] 入$0.11 出$0.55
+~ us.openai.gpt-daybreak-blue-6-sol  [bedrock_converse/chat] 入$2.2 出$11
+~ us.xai.grok-4.6  [bedrock_converse/chat] 入$2.2 出$6.6
+~ us.xai.grok-4.7  [bedrock_converse/chat] 入$2.2 出$6.6
+~ vertex_ai/xai/grok-4.1-fast-non-reasoning  [vertex_ai/chat] 入$0.2 出$0.5
+~ vertex_ai/xai/grok-4.1-fast-reasoning  [vertex_ai/chat] 入$0.2 出$0.5
+
+--- 补丁变更（add-on-data.json）---
++ 新增补丁 dashscope/kimi/kimi-k3.2-flash  [dashscope/chat] 入$0.3333 出$1.333
+
