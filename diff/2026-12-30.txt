@@ -1,0 +1,16 @@
+===== 2026-12-30 21:32:20 更新 =====
+新增 7 / 减少 0 / 变更 2
+
+--- 新增模型（7）---
++ fireworks_ai/accounts/fireworks/models/drex  [fireworks_ai/decisions] 入$0.035 出$0
++ fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast  [fireworks_ai/chat] 入$3.125 出$10.62
++ gnani/evon-v3.5  [gnani/chat] 入$0.1506 出$0.5915
++ oathbreaker/oathbreaker-hy4.1-flash  [oathbreaker/chat] 入$0.16 出$0.48
++ replicate/ideogram-ai/ideogram-v4-turbo  [replicate/image_generation] 入- 出- 图$0.03
++ replicate/recraft-ai/recraft-v4-styles  [replicate/image_generation] 入- 出- 图$0.035
++ replicate/recraft-ai/recraft-v4-styles-svg  [replicate/image_generation] 入- 出- 图$0.05
+
+--- 发生变更（2）---
+~ fal_ai/blackforestlabs/flux-3/edit-image  [fal_ai/image_generation] 入- 出- 图$0.048
+~ fal_ai/blackforestlabs/flux-3/text-to-image  [fal_ai/image_generation] 入- 出- 图$0.048
+
