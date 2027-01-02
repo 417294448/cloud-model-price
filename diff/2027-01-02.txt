@@ -1,0 +1,11 @@
+===== 2027-01-02 21:32:17 更新 =====
+新增 0 / 减少 0 / 变更 6
+
+--- 发生变更（6）---
+~ gemini/gemini-3.7-flash  [gemini/chat] 入$1.5 出$7.5
+~ opencode/gemini-3.6-flash  [opencode/chat] 入$1.5 出$7.5
+~ opencode/gemini-3.7-flash  [opencode/chat] 入$1.5 出$7.5
+~ opencode/gemini-3.8-flash  [opencode/chat] 入$1.5 出$7.5
+~ opencode/gemini-3.8-flash-lite-tts  [opencode/audio_speech] 入$1 出$12
+~ opencode/gemini-3.8-flash-tts  [opencode/audio_speech] 入$1 出$18
+
